@@ -92,7 +92,6 @@
   }
   .record .disc { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; }
   .record svg { width: 100%; height: 100%; display: block; overflow: visible; }
-  .spin { width: 100%; height: 100%; will-change: transform; }
   /* preview card: appears over the turntable once the needle is down */
   .stage { position: relative; }
   .preview {
@@ -289,10 +288,10 @@
         </g>
       </svg>
 
-      <!-- the record: flips in CSS 3D, spins as a whole; the sheen stays still -->
+      <!-- the disc flips as a whole; only its label and surface marks spin.
+           Keep circular grooves still to avoid shimmer from rotating subpixel lines. -->
       <div class="record">
         <div class="disc" id="disc">
-          <div class="spin" id="spin">
           <svg viewBox="-360 -360 720 720" id="recordSvg" aria-hidden="true">
             <defs>
               <!-- the cover is the circle's fill, so it can never be painted as a bare square -->
@@ -303,6 +302,8 @@
             <circle r="360" fill="#0b0b0b"/>
             <g id="grooves"></g>
             <g id="highlights"></g>
+            <g id="spin">
+            <g id="surfaceMarks"></g>
             <g id="label">
               <circle r="118" id="labelBg" style="fill: var(--accent)"/>
               <g id="labelCover" class="label-cover">
@@ -321,8 +322,8 @@
               <text x="18" y="72" font-size="9" letter-spacing="1" fill="rgba(255,255,255,.7)" font-family="system-ui">℗ 2026</text>
               <circle r="7" fill="#d8d8d4"/>
             </g>
+            </g>
           </svg>
-          </div>
           <div class="sheen"></div>
         </div>
       </div>
@@ -433,8 +434,8 @@ function annulus(ro, ri) {
 function drawRecord() {
   const side = SIDES[state.side];
   state.bands = layoutBands(side.tracks);
-  const g = $('grooves'), h = $('highlights');
-  g.replaceChildren(); h.replaceChildren();
+  const g = $('grooves'), h = $('highlights'), marks = $('surfaceMarks');
+  g.replaceChildren(); h.replaceChildren(); marks.replaceChildren();
   // lead-in and run-out: smooth, slightly glossier
   el('path', { d: annulus(358, R_OUT + 1), fill: '#161616', 'fill-rule': 'evenodd' }, g);
   el('path', { d: annulus(R_IN - 2, 120), fill: '#151515', 'fill-rule': 'evenodd' }, g);
@@ -456,14 +457,14 @@ function drawRecord() {
   for (let k = 0; k < 70; k++) {
     const r = R_IN + rnd() * (356 - R_IN), a = rnd() * Math.PI * 2;
     el('circle', { cx: (r * Math.cos(a)).toFixed(1), cy: (r * Math.sin(a)).toFixed(1),
-                   r: (0.5 + rnd() * 1.3).toFixed(2), fill: `rgba(255,255,255,${(0.12 + rnd() * 0.3).toFixed(2)})` }, g);
+                   r: (0.5 + rnd() * 1.3).toFixed(2), fill: `rgba(255,255,255,${(0.12 + rnd() * 0.3).toFixed(2)})` }, marks);
   }
   for (let k = 0; k < 7; k++) {
     const r = R_IN + 10 + rnd() * (R_OUT - R_IN - 20), a0 = rnd() * Math.PI * 2, a1 = a0 + 0.15 + rnd() * 0.5;
     el('path', { d: `M ${(r * Math.cos(a0)).toFixed(1)},${(r * Math.sin(a0)).toFixed(1)} A ${r},${r} 0 0,1 ${(r * Math.cos(a1)).toFixed(1)},${(r * Math.sin(a1)).toFixed(1)}`,
-                 fill: 'none', stroke: 'rgba(255,255,255,.09)', 'stroke-width': 0.8 }, g);
+                 fill: 'none', stroke: 'rgba(255,255,255,.09)', 'stroke-width': 0.8 }, marks);
   }
-  el('path', { d: 'M 150,-40 L 330,-95', stroke: 'rgba(255,255,255,.06)', 'stroke-width': 0.8 }, g);
+  el('path', { d: 'M 150,-40 L 330,-95', stroke: 'rgba(255,255,255,.06)', 'stroke-width': 0.8 }, marks);
   $('labelSide').textContent = 'SIDE ' + state.side;
   $('labelCount').textContent = side.tracks.length + ' TRACKS';
   $('labelText').textContent = ('LONGPLAY • SIDE ' + state.side + ' • ').repeat(3);
@@ -666,7 +667,7 @@ function frame(t) {
   state.speed += (state.targetSpeed - state.speed) * Math.min(1, dt * (state.targetSpeed > state.speed ? 1.6 : 0.9));
   state.spin = (state.spin + state.speed * dt) % 360;
   if (!reduced) {
-    spinEl.style.transform = `rotate(${state.spin.toFixed(2)}deg)`;
+    spinEl.setAttribute('transform', `rotate(${state.spin.toFixed(2)} 0 0)`);
     $('strobe').setAttribute('transform', `rotate(${state.spin.toFixed(2)} ${C.x} ${C.y})`);
   }
   // while playing, the stylus slowly follows the groove inward
