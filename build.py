@@ -20,6 +20,7 @@ SITE = 'https://expectfun.github.io/longplay/'
 UI = {
     'ru': {
         'back': 'Назад к пластинке', 'tracks_nav': 'Другие треки',
+        'description': 'Сборник текстов о музыке и не только. Сторона A — год в музыке, сторона B — другие тексты.',
         'position': 'Сторона {side} · трек {n} из {total}', 'draft_position': 'Черновик · пока не на пластинке',
         'draft': 'черновик', 'play': 'Включить видео', 'other_lang': 'Read in English',
         'liner': 'Вкладыш', 'liner_sub': 'о проекте',
@@ -44,6 +45,7 @@ UI = {
     },
     'en': {
         'back': 'Back to the record', 'tracks_nav': 'Other tracks',
+        'description': 'A collection of essays on music and more. Side A is a year in music; Side B is other writing.',
         'position': 'Side {side} · Track {n} of {total}', 'draft_position': 'Draft · not on the record yet',
         'draft': 'draft', 'play': 'Play video', 'other_lang': 'Читать по-русски',
         'liner': 'Liner notes', 'liner_sub': 'about the project',
@@ -190,6 +192,49 @@ def alternates(urls):
     return ''.join(f'\n<link rel="alternate" hreflang="{code}" href="{SITE}{path}">' for code, path in urls.items())
 
 
+def first_paragraph(body):
+    """Plain text of the first paragraph, as a fallback description for pages without a teaser."""
+    for block in re.split(r'\n\s*\n', body.strip()):
+        text = block.strip()
+        if not text or text.startswith(('#', '!', '---', '```')):
+            continue
+        text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', text)
+        text = re.sub(r'[*_`]+', '', text)
+        return re.sub(r'\s+', ' ', text)
+    return ''
+
+
+def social_meta(title, desc, url, image, lang, og_type='website', published='', has_alt=False, image_size=None):
+    """Canonical URL, description, Open Graph and Twitter Card tags for link previews."""
+    e = lambda s: html.escape(s, quote=True)
+    locale, alt_locale = ('ru_RU', 'en_US') if lang == 'ru' else ('en_US', 'ru_RU')
+    tags = [
+        f'<link rel="canonical" href="{e(url)}">',
+        f'<meta name="description" content="{e(desc)}">',
+        f'<meta property="og:type" content="{og_type}">',
+        '<meta property="og:site_name" content="Longplay">',
+        f'<meta property="og:title" content="{e(title)}">',
+        f'<meta property="og:description" content="{e(desc)}">',
+        f'<meta property="og:url" content="{e(url)}">',
+        f'<meta property="og:locale" content="{locale}">',
+    ]
+    if has_alt:
+        tags.append(f'<meta property="og:locale:alternate" content="{alt_locale}">')
+    tags.append(f'<meta property="og:image" content="{e(image)}">')
+    if image_size:
+        tags.append(f'<meta property="og:image:width" content="{image_size[0]}">')
+        tags.append(f'<meta property="og:image:height" content="{image_size[1]}">')
+    if og_type == 'article' and published:
+        tags.append(f'<meta property="article:published_time" content="{e(published)}">')
+    tags.extend([
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{e(title)}">',
+        f'<meta name="twitter:description" content="{e(desc)}">',
+        f'<meta name="twitter:image" content="{e(image)}">',
+    ])
+    return '\n' + '\n'.join(tags)
+
+
 def knob_text(lang, cyber=False):
     """The knob's position names; a cyber post's knob has a fourth, cyber."""
     text = {**UI[lang]['knob'], **({'cyber': UI[lang]['cyber']['knob']} if cyber else {})}
@@ -272,8 +317,19 @@ def build_post(meta, body, sides, pairs, posts):
         other = pairs[slug]
         alt_link = lang_switch(lang, {'ru': f'../{other}/', 'en': f'../{other}/'})
         alt_urls['en' if lang == 'ru' else 'ru'] = f'{other}/'
+    page_url = f'{SITE}{slug}/'
+    og_default = f'{SITE}images/og-{lang}.png'
+    og_image = urllib.parse.urljoin(page_url, meta['cover']) if 'cover' in meta else og_default
+    og_desc = meta.get('teaser') or first_paragraph(body) or ui['description']
     page = fill(TEMPLATES['post'], {
         'lang': lang,
+        'meta': social_meta(
+            meta['title'], og_desc, page_url, og_image, lang,
+            og_type='website' if meta['page'] else 'article',
+            published='' if meta['draft'] or meta['page'] else meta.get('date', ''),
+            has_alt=len(alt_urls) > 1,
+            image_size=None if 'cover' in meta else (1200, 630),
+        ),
         'alternates': alternates(alt_urls) if len(alt_urls) > 1 else '',
         't_back': ui['back'],
         'knob_text': knob_text(lang, meta.get('theme') == 'cyber'),
@@ -342,6 +398,11 @@ def build_index(posts, sides, pairs, lang, previews):
     page = fill(TEMPLATES['index'], {
         'sides': json.dumps(data, ensure_ascii=False, indent=1),
         'lang': lang, 'root': root,
+        'meta': social_meta(
+            'Longplay', ui['description'], f'{SITE}en/' if lang == 'en' else SITE,
+            f'{SITE}images/og-{lang}.png', lang,
+            has_alt=True, image_size=(1200, 630),
+        ),
         'alternates': alternates({'ru': '', 'en': 'en/'}),
         'lang_switch': lang_switch(lang, {'ru': '../', 'en': 'en/'}),
         'knob_text': knob_text(lang),

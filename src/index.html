@@ -6,7 +6,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap" rel="stylesheet">
-<title>Longplay</title>{{alternates}}
+<title>Longplay</title>{{meta}}{{alternates}}
+<link rel="icon" href="{{root}}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{root}}favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="{{root}}apple-touch-icon.png">
+<meta name="theme-color" content="#12100e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3eee6" media="(prefers-color-scheme: light)">
 <script>
   // the theme knob's choice, before anything is drawn; none saved = follow the system
   try { const t = localStorage.getItem('lp-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
