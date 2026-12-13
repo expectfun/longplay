@@ -1,12 +1,12 @@
 ---
 title: "What Does Cyberpunk Sound Like?"
-draft: true
+date: 2026-12-13
 series: music
 theme: cyber
 rain: "HAPPY BIRTHDAY SASHA | С ДНЁМ РОЖДЕНИЯ САША | お誕生日おめでとう サーシャ | 生日快乐 萨沙 | 생일 축하해 사샤 | عيد ميلاد سعيد يا ساشا | יום הולדת שמח סשה | ΧΡΟΝΙΑ ΠΟΛΛΑ ΣΑΣΑ"
 author: Eugene Trifonov
 cover: ../images/cybersound/01.jpg
-teaser: "This year, cyberpunk feels like the right topic for my music post. Back in school I read William Gibson's novel «Neuromancer», and ever since I've been waiting for someone to adapt it."
+teaser: "This topic feels timely in 2026: while the «Neuromancer» series is getting ready for release, reality has become "the cyberpunk we deserve"."
 translation: machine
 ---
 
@@ -14,15 +14,13 @@ translation: machine
 
 Hi, Sasha! This year, cyberpunk feels like the right topic for my music post.
 
-Back in school I read William Gibson's novel «Neuromancer», and ever since I've been waiting for someone to adapt it. After many years the wait is ending: the series is set to premiere in January 2027.
-
-Meanwhile, reality is becoming something like "the cyberpunk we deserve" (as a Russian internet joke puts it). Artificial intelligence, the power of corporations, hacks, deepfakes, robots, and an overall feeling of "high tech, low life".
+The «Neuromancer» series based on William Gibson's novel is coming out soon, so the main book of the whole genre is finally getting an adaptation. Meanwhile, reality has become "the cyberpunk we deserve" (as a Russian internet joke puts it). All around us are artificial intelligence, tech corporations, hacks, deepfakes, robots, and the feeling of "high tech, low life".
 
 A lot has already been written about this genre, including [by me](../cyberpunk2020-en/). But it's usually associated with something visual: films, anime, video games. It's clear "what it looks like", and many would call the photo above "cyberpunk" (if you ignore the station's name, «Шелепиха», Shelepikha).
 
 But what does it sound like? What can be called "cyberpunk music"? I think it's an interesting question with no single "right answer". So I picked eight different answers and described them all.
 
-*If the animations or the lack of a light theme get in the way of reading this text, you can take the blue pill and go back to the boring standard look. But if you'd rather have as much atmosphere as possible, you can choose the red one (ideally with the post open on a computer in full screen). And if everything's fine as it is, you can just keep reading.*
+*If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the boring standard look with a light theme. But if you'd rather fall down the rabbit hole instead, the most atmospheric way to read this post is this: in a dark room, open this page on a computer in full screen and choose the red one. And if everything's fine as it is, you can just ignore the pills and keep reading.*
 
 
 {{pills}}
@@ -31,29 +29,33 @@ But what does it sound like? What can be called "cyberpunk music"? I think it's 
 
 ## Answer 1: Soundtracks
 
-Since cyberpunk is best known from films, their music is the obvious candidate. What comes to mind first is the Greek film composer Vangelis's soundtrack for the original «Blade Runner» (1982): it has the acknowledged status of a masterpiece and its own recognizable aesthetic, and I simply love it myself.
+Since cyberpunk is best known from films, their music is the obvious candidate. What comes to mind first is the music the film composer Vangelis wrote for «Blade Runner» (1982). It's considered an acknowledged masterpiece, it has its own recognizable style, and I simply love it myself.
 
-The film is known for its "atmosphere"; what matters here are the unhurried flights of cars between emptied-out skyscrapers with glowing advertisements. Science fiction is crossed with noir: a cruel world, suspicious silhouettes, a laconic hero tracks down offenders and gets involved with a woman. And sitting alone, he pours himself whiskey… and uses a futuristic voice interface. (When I was laying out this post on the site, I was talking to Claude Code in much the same way.) The sounds of his computer system became part of the soundtrack:
+The film is known for its "atmosphere": flying cars drift unhurriedly between emptied-out skyscrapers with glowing advertisements. A lot of 1940s noir was added to the science fiction here: a harsh world and a femme fatale, deep shadows and cigarette smoke, a laconic hero on the trail of criminals. Sitting alone, he pours himself whiskey… and uses a futuristic voice interface.
+
+This scene is interesting to rewatch in 2026, because now I often give tasks to AI agents out loud myself. The film's soundtrack opens with exactly these voice commands and the sounds of the computer system, woven into the music:
 
 https://www.youtube.com/watch?v=jKCdNnAEpJY
 
-The soundtrack is just as unhurried. While others in the early 80s used synthesizers for upbeat dancing, Vangelis, on the contrary, made his music as "drawn out" and ambient as possible. It's like watching a flowing river: don't wait for a "resolution"; the process matters, not the result.
+Everything in the film sounds as unhurried as it looks. While others in the early 80s used synthesizers for upbeat dancing, Vangelis, on the contrary, made his music as "drawn out" and ambient as possible. It's like watching a flowing river: don't wait for a "resolution"; the process matters, not the result.
 
-But for all the significance of this record, it's a very banal answer to the question of "cyberpunk music". The obvious follow-up: "A masterpiece, sure, but everything about it has long been clear. What else stands out? Even among soundtracks?"
+It became one of the major soundtracks in history. No wonder the sequels clearly took it into account: you can hear echoes of it both in the film «Blade Runner 2049» (scored by Hans Zimmer) and in the new series «Blade Runner 2099» (unfortunately, not a very remarkable one).
 
-Hans Zimmer fans may recall his work on the sequel «Blade Runner 2049». Fans of Daft Punk and Nine Inch Nails, the films «Tron: Legacy» and «Tron: Ares». It's a pity that the Tron sequels have made people half forget the original 1982 film, whose special effects were more modest than today's but used with far more inventiveness. Its music also came from someone significant: Wendy Carlos, an important figure in early electronic music.
+But for all the significance of this record, picking it as "cyberpunk music" is very banal. It's a masterpiece, but everything about it has long been clear. What else comes to mind among soundtracks?
 
-Gamers might name the music of the Deus Ex franchise. The menu sounds of the very first game, from 2000, still make many people nostalgic. And later Michael McCann's soundtrack for «Deus Ex: Human Revolution» (2011) drew attention, especially the track «[Icarus](https://www.youtube.com/watch?v=FUy87tpfNe4)».
+The Tron franchise is interesting because its music has always come from notable people. For the original 1982 film it was Wendy Carlos, an important figure in early electronic music; for «Tron: Legacy», Daft Punk; and for the recent «Tron: Ares», Nine Inch Nails. The Daft Punk record drew the most attention, up to reactions like "the film is rubbish, but the music is great".
+
+Gamers might recall the music of the Deus Ex series. The menu sounds of the very first game, from 2000, still make many people nostalgic. And later Michael McCann's soundtrack for «Deus Ex: Human Revolution» (2011) drew attention, especially the track «[Icarus](https://www.youtube.com/watch?v=FUy87tpfNe4)».
 
 Anime fans might name, for example, the music from «Ghost in the Shell», «Akira» and «Serial Experiments Lain». It differs noticeably from Western soundtracks, and local traditional motifs can be woven into the futuristic worlds. Here's the intro of «Ghost in the Shell», where you can not only hear the music but also see the green characters that partly inspired the green code in «The Matrix»:
 
 https://www.youtube.com/watch?v=Uf7Pn8GB_jI
 
-Oh yes, «The Matrix». If Rage Against the Machine isn't a science fiction band, but its song «Wake Up» closes a cyberpunk film whose antagonist is the machine and whose hero is told to "wake up"... what does that tell us about the song? The film didn't so much make the music that the composer Don Davis wrote for it famous as popularize existing tracks by various artists (from Propellerheads to Marilyn Manson), but it became an important snapshot of its era.
+Oh yes, «The Matrix». If Rage Against the Machine isn't a science fiction band, but its song «Wake Up» closes a cyberpunk film whose hero is told "Wake up" and fights against the machine... what does that tell us about the song? The film didn't so much make the music that the composer Don Davis wrote for it famous as popularize existing tracks by various artists (from Propellerheads to Marilyn Manson), but it became an important snapshot of its era.
 
-Something similar goes for the film «Hackers»: it gathered tracks by important electronic acts like Orbital, Underworld and The Prodigy, who matter in their own right, but for some people became associated precisely with this story.
+Something similar goes for the film «Hackers» and the game «Wipeout». Both gathered tracks by 90s British electronic acts like Orbital, Underworld and Leftfield, who mattered in their own right, but for some people ended up associated with that particular work.
 
-And personally, I also like the music from the game «Cyberpunk 2077», although I never played the whole game through. It's almost the opposite of Vangelis: it often sounds harsh, dirty, energetic, with track titles like «[Scavengers](https://www.youtube.com/watch?v=rie_ijfztgk)». Instead of pensive ambient, brutality as it is.
+And personally, I also like the electronic music from the game «Cyberpunk 2077». The game itself is inspired by classic cyberpunk like «Blade Runner», but the soundtrack is almost the opposite of Vangelis. Where he has pensive ambient with track titles like «Tears in Rain», here a lot sounds harsh, dirty and energetic, with titles like «[Scavengers](https://www.youtube.com/watch?v=rie_ijfztgk)».
 
 ---
 
@@ -61,27 +63,27 @@ And personally, I also like the music from the game «Cyberpunk 2077», although
 
 And if not soundtracks, then what?
 
-Another obvious association is electronic music. For a technological genre, "technological" music, made on the principle of "press a button" rather than "pluck a string".
+Another obvious guess: electronic music in general. For a technological genre, "technological" music, made on the principle of "press a button" rather than "pluck a string".
 
-Here it's interesting to go chronologically. Today some people may hear the words "electronic music" as "thumping club beats", and what's futuristic about banal dancing? But when it was all just emerging, things were different.
+Here it's interesting to go chronologically. Today some people may hear the words "electronic music" as "banal thumping club beats", and then what does cyberpunk have to do with it? But when it was just emerging, things were different.
 
-Theremin performances in the 1920s seemed to audiences like "something from another world" (how come you don't have to touch the instrument?), and later its sound came in handy in Hollywood for science fiction films. Avant-garde works of the mid-20th century, as befits them, provoked mixed reactions ("Is this really music?"). And in 1968, Wendy Carlos's album «Switched-On Bach» showed "look, Bach can be played on a synthesizer", and later went platinum: this the public somehow found easier to understand.
+Theremin performances in the 1920s seemed to audiences like something from another world ("How come you don't have to touch the instrument?"), and later its sound came in handy for science fiction films. The works of mid-20th-century avant-gardists, as befits them, provoked mixed reactions ("Is this really music?"). In 1968, Wendy Carlos's album «Switched-On Bach» showed "look, Bach can be played on a synthesizer", and this the public found much easier to understand. In the 1970s, Germans like Tangerine Dream made "cosmic" music, and Brian Eno invented ambient.
 
 ![](../images/cybersound/carlos.jpg)
 
-None of this is exactly cyberpunk, but it raised lots of questions for people about "the technological future". Curiously, in places they echo the ones people now discuss in connection with generative music.
+None of this is exactly cyberpunk, but it raised lots of questions for people about "the technological future". Often similar to how generative music is discussed now:
 
-"Is this even music? What are 'music' and 'creativity' anyway? What are the roles of the human and the instrument? How are they changing now? Will machines replace live musicians? And if someone made a track with a machine, how do you then perform it live?"
+"If a machine is playing, is it music and creativity or not? What is 'music' anyway? Is electronic music a new word in art, or artificial junk to be shunned in favor of the real human thing? What are the roles of the human and the instrument? How are they changing now? Won't machines replace live musicians? And how do you perform this live?"
 
-And here Kraftwerk come to mind, the first mass-popular electronic group. They didn't run from these questions; on the contrary, they built their image of "robot musicians" around them (which later influenced others like Daft Punk). When an album called «The Man-Machine» has the line "We Are the Robots" performed through a vocoder, it sounds like a manifesto.
+And here Kraftwerk come to mind, the first mass-popular electronic group. They didn't run from these questions; on the contrary, they built their image of "robot musicians" around them (later it influenced many, like Daft Punk). When an album called «The Man-Machine» has the line "We Are the Robots" performed through a vocoder, it sounds like a manifesto.
 
 https://www.youtube.com/watch?v=u_DZmgArjqU
 
 People had questions about Kraftwerk too, about how "programmed" their music was. "What are they even doing during concerts? Pressing 'Play' and then checking their email?" Well, the "email" myth was [debunked](https://test.cdm.link/2015/02/27/kraftwerk-live-rig-exposed-really-checking-email/), but tellingly, that took studying a video shot from the balcony. The band members never explained what was going on in detail, deliberately leaving the audience in the dark about "what the human does and what the machine does".
 
-The merging of human and machine is a key question for cyberpunk too. But robots aren't specific to it; they belong to science fiction in general. What's more typical of cyberpunk is something like replicants with implanted memories. Was anyone inspired by that kind of thing?
+The blurred line between human and machine is a key question for cyberpunk too. The hero of «Blade Runner», say, is busy precisely with trying to tell one from the other. But cyberpunk is dark, while Kraftwerk are more like the robots of more optimistic science fiction. Is there anything in early electronic music closer to the genre?
 
-Here I think of the British musician Gary Numan. He formed Tubeway Army in 1977, at the height of punk rock's popularity, but quickly turned toward electronics. His image became robotic, and his music was shaped by the work of Philip K. Dick. In the end, the album «Replicas» and its song «Are 'Friends' Electric?», about an android prostitute, became among the first mass successes of synthesizer music in Britain.
+Here I think of the British musician Gary Numan. He formed Tubeway Army in 1977, at the height of punk rock's popularity, but quickly turned toward electronics. His image became robotic, and his music was shaped by the work of Philip K. Dick. In the end, the album «Replicas» and its song «Are 'Friends' Electric?» became among the first mass successes of synthesizer music in Britain. The author later explained that the song is about an android providing sexual services, but the lyrics are abstract enough for this to have gone unnoticed by the public.
 
 https://www.youtube.com/watch?v=BEop9nuTSrg
 
@@ -91,27 +93,27 @@ Numan isn't often remembered now, and hardly anyone needs his later albums. But 
 
 ## Answer 3: Hard electronic music (from the 1980s)
 
-In the 1980s, as electronic instruments became more affordable, the music made with them became truly mainstream. But although synth-pop owed a lot to Kraftwerk and Numan, its path parted from cyberpunk's. When any student can end up behind a synthesizer, you get dance-pop hits that have nothing to do with science fiction thematically and sound too optimistic for the genre.
+When electronic instruments became more affordable, the music made with them became truly mainstream, and synth hits thundered through the 80s. But although synth-pop owed a lot to Kraftwerk and Numan, here its path parted from cyberpunk's. Once any student could end up behind a synthesizer, dance songs like A-ha's «Take On Me» started appearing, which no longer had anything to do with science fiction thematically and sounded life-affirming.
 
 The world of cyberpunk is a troubled one. It's often described with the words "high tech, low life": technology has advanced, but people aren't better off. The social contract is broken and lawlessness reigns; there's crime on the streets, and the corporations run their own inhuman meat grinder.
 
 So while people danced to the Pet Shop Boys, cyberpunk clearly called for electronic music, but a *different* kind. Hard, dirty, dark, dystopian. The kind that would sound right in the club Neo's acquaintances invite him to at the beginning of «The Matrix». And that kind was developing in the 80s too, it just got far less radio play. With its own sources of inspiration, like the band Suicide.
 
-Partly, the word "industrial" matters here. Although the genre isn't directly "cyberpunk", in a sense it's about "technology and discomfort", so the overlap is tangible. Another important abbreviation here is EBM ("electronic body music"). In general, the words "electronic body music" could apply to lots of things (originally Ralf Hütter of Kraftwerk said them in an interview), but the abbreviation came to mean something like "danceable industrial".
+Partly, the word "industrial" matters here. Although the genre isn't directly "cyberpunk", in a sense it's about "technology and discomfort", so the overlap is tangible. (One American industrial band of the 1990s named itself Machines of Loving Grace after an ironic hippie-era [poem](https://en.wikipedia.org/wiki/All_Watched_Over_by_Machines_of_Loving_Grace). In 2024, another person, writing an [essay](https://darioamodei.com/essay/machines-of-loving-grace) about a possible techno-utopia thanks to AI, also called it «Machines of Loving Grace». That person was Anthropic co-founder Dario Amodei.)
+
+Another important abbreviation is EBM ("electronic body music"). In general, the words "electronic body music" could apply to lots of things; originally Ralf Hütter of Kraftwerk said them in an interview. But in the end the abbreviation came to mean something like "danceable industrial".
 
 https://www.youtube.com/watch?v=AGHMS_zh0zM
 
-The British band Nitzer Ebb's song «Join in the Chant» sounds so repetitive and relentless, as if a nail is being hammered into your head, but so rhythmic and bouncy that you want to dance while it's being hammered in. And it became a niche club favorite. Now someone writes in the comments: "When I was young I thought this is how all clubs would sound in the future."
+The British band Nitzer Ebb's song «Join in the Chant» sounds so repetitive and relentless, as if a nail is being hammered into your head. And yet so rhythmic and bouncy that you want to move while it's being hammered in. Back then it became a niche club favorite. And now someone writes in the comments: "When I was young I thought this is how all clubs would sound in the future."
 
-Other Brits, Clock DVA, refer to «A Clockwork Orange» in their name: the "DVA" there is, in fact, "two" (the novel's slang is built on Russian). But the lyrics of the song «[The Hacker](https://www.youtube.com/watch?v=BK9YA4EOFZs)» are closer to cyberpunk novels than to Anthony Burgess. It sounds not like "pounding" but rather like "atmospheric gloom".
+Other Brits, Clock DVA, refer to «A Clockwork Orange» and its "nadsat" slang in their name: the "DVA" in this case is, in fact, "two" (nadsat is built on Russian). But the lyrics of the song «[The Hacker](https://www.youtube.com/watch?v=BK9YA4EOFZs)» are closer to cyberpunk novels than to Anthony Burgess. It sounds not like Nitzer Ebb's "pounding" but rather like "atmospheric gloom".
 
-There were as many as two important "fronts": in Belgium, the band Front 242, and in Canada, Bill Leeb (formerly of Skinny Puppy) was inspired by it and founded Front Line Assembly. Now Front Line Assembly's album «Tactical Neural Implant» (1992) comes up in discussions of "what is cyberpunk music". Its EBM sound is polished, and the titles match the genre: «Bio-Mechanic», «Mindphaser», and the "implant" from the album's title.
+There were as many as two important "fronts": in Belgium, the band Front 242, and in Canada, Bill Leeb (formerly of Skinny Puppy) was inspired by it and founded Front Line Assembly. And now, in online discussions of "what is cyberpunk music", Front Line Assembly's album «Tactical Neural Implant» (1992) keeps coming up. Its EBM sound is polished, and the titles match the genre: «Bio-Mechanic», «Mindphaser», and the "implant" from the album's title.
 
 https://www.youtube.com/watch?v=RWjBPIbJMzY
 
-Others continued this line further, like KMFDM. Things sound even harder and more aggressive with Atari Teenage Riot, usually labeled "digital hardcore". Industrial like Nine Inch Nails seems to stand apart from all this, but when Trent Reznor presents a dystopian future on «Year Zero», it turns out not to have strayed too far either.
-
-And a funny little detail. Another American industrial band of the 1990s named itself Machines of Loving Grace after a hippie-era [poem](https://en.wikipedia.org/wiki/All_Watched_Over_by_Machines_of_Loving_Grace) that seems both to praise a future techno-utopia and to be ironic about those who praise it. In 2024, another person, writing an [essay](https://darioamodei.com/essay/machines-of-loving-grace) about a possible techno-utopia thanks to AI, also called it «Machines of Loving Grace». That person was Anthropic co-founder Dario Amodei.
+In the 90s, people like KMFDM continued a similar line, and new "hard electronics" appeared too, like the "digital hardcore" of Atari Teenage Riot. And among newer music, I think of the bands Brutalismus 3000 and Bassvictim, which partly recall Crystal Castles. I don't know what they themselves would say about associations with cyberpunk, but they'd hardly argue that they make deliberately abrasive electronic music.
 
 ---
 
@@ -153,7 +155,7 @@ The Future Sound of London started their career with straightforward club music,
 
 And besides the album's tracks not really lending themselves to genre labels, they also differ a lot from each other. On RateYourMusic it's tagged "big beat", "dark ambient", "downtempo" and "post-industrial" all at once. How many other records bring those together?
 
-Even the singles from «Dead Cities» are opposites. The first is the aggressive «[We Have Explosive](https://www.youtube.com/watch?v=Pgi4DzsDH94)», which seems to want to take sandpaper to your ears on purpose (a year earlier Aphex Twin did roughly the same in «Ventolin»). The other, on the contrary, is the ambient «My Kingdom», which brings together samples from «Blade Runner», «Once Upon a Time in America» and the psychedelic band Ozric Tentacles.
+Even the singles from «Dead Cities» are opposites. The first is the aggressive «[We Have Explosive](https://www.youtube.com/watch?v=Pgi4DzsDH94)», which seems to want to take sandpaper to your ears on purpose. The other, on the contrary, is the ambient «My Kingdom», which brings together samples from «Blade Runner», «Once Upon a Time in America» and the psychedelic band Ozric Tentacles.
 
 https://www.youtube.com/watch?v=8z0xT8GvK3g
 
@@ -171,11 +173,13 @@ And «Dead Cities» is to me something like the dark twin brother of «Lifeforms
 
 The title track opens with the line "I've killed a man, a man who looked like me", a sample from the film «Deep Cover» (1992). I haven't seen it, but apparently it's Laurence Fishburne who says it. It was three years before «The Matrix» came out and Fishburne entered the cyberpunk canon as Morpheus. In a sense, The Future Sound of London really did turn out to be "the sound of the future", anticipating it.
 
+At the same time, they're flesh of the flesh of all 1990s British electronic music, which experimented in every way imaginable. FSOL's track «We Have Explosive», say, brings to mind Aphex Twin's «Ventolin», released a year earlier and deliberately as uncomfortable as possible. And if you think of the other "electronic Brits" of the 90s, from the hooligans The Prodigy to the brainiacs Autechre, does the word "cyberpunk" apply to them? Probably far less than to FSOL, but to some extent, yes.
+
 ---
 
 ## Answer 6, a concept hip-hop album: Deltron 3030, «Deltron 3030» (2000)
 
-Deltron 3030 is something like "Gorillaz before Gorillaz". It has three members: Del the Funky Homosapien raps, Dan the Automator handles the beats, Kid Koala is the turntablist. When they got together to record the album, they brought in Damon Albarn for one song. And when Albarn then started the "gorillas" himself, he brought in all three to record the debut album, and in places it came out similar to that very joint song of theirs, «Time Keeps On Slipping».
+Deltron 3030 is something like "Gorillaz before Gorillaz". It has three members: Del the Funky Homosapien raps, Dan the Automator handles the beats, Kid Koala is the turntablist. When they got together to record the album, they brought in Damon Albarn for one song. And when, a bit later, Albarn started the "gorillas" himself, he brought in all three to record the debut album, and in places it came out similar to that very joint song of theirs, «Time Keeps On Slipping».
 
 ![](../images/cybersound/deltron.jpg)
 
@@ -189,13 +193,21 @@ https://www.youtube.com/watch?v=s7FxVSDLonY
 
 In the end, the only visual is the cover with the [Perisphere](https://en.wikipedia.org/wiki/Trylon_and_Perisphere) from the 1939 World's Fair. But some fan, making a homemade [karaoke version](https://www.youtube.com/watch?v=VMjnamS8sE4) of a song, used footage from films like «The Matrix» and «I, Robot» in it, so you can tell what context this music lives in.
 
+And in 2025 came a very different cyberpunk album from another hip-hop trio of the "one raps, two handle the music" kind. The band clipping. had recorded songs about all sorts of grim stuff before, but this time decided to focus on the technological kind. The result is the album «Dead Channel Sky», whose title refers to the opening line of «Neuromancer».
+
+It's something powerful but idiosyncratic: like music for a party in post-apocalyptic catacombs, where they'll burn electricity on DIY gear until the power gets cut. Modem dial-up sounds, grinding and glitches, an energetic beat, and on top of it all the fast rapping of Daveed Diggs. I first knew him from «Hamilton», where, as Lafayette and Jefferson, he handled the musical's fastest lines, but here his role is completely different.
+
+https://www.youtube.com/watch?v=fwI1FqU_qk0
+
+And I'll mention one more hip-hop track. Run the Jewels usually rap not about the future but about the social problems of present-day capitalism. But in principle, add neon and implants to that and you get a cyberpunk world with a broken social contract, brutality and corporations. And once it actually happened: when they recorded the song [«No Save Point»](https://www.youtube.com/watch?v=YAVvwv-YSJ4) for the game Cyberpunk 2077.
+
 ---
 
 ## Answer 7: Darksynth and the like (from the 2000s)
 
-Almost everything mentioned above appeared in the 20th century. By its end, many expected change from the year 2000, and the cyberpunk film «Strange Days» is set in the last days of 1999. So what happened to the genre (not only in music) after that watershed year?
+Most of the albums and films mentioned above appeared in the 20th century. By its end, many expected change from the year 2000, and the cyberpunk film «Strange Days» is set in the last days of 1999. So what happened to the genre (not only in music) after that watershed year?
 
-Few new big works appeared, and the old ones began to look nostalgically dated. At first the genre was "about the future", and then it became "about the future as it was imagined in the past".
+Few new big works appeared, and the old ones began to look nostalgically dated. In the 80s people could imagine the 21st century as drenched in neon, but when that century arrived, neon came to be associated with the 80s instead. At first the genre was "about the future", and then it became "about the future as it was imagined in the past".
 
 And in some respects it was imagined correctly: computer technology and megacorporations really did play an ever larger role, and far from always a positive one. But it happened without hordes of flashy replicants and implants. It all turned out more mundane: here's your cloud storage subscription, now pay rent for your virtual corner, and we'll be able to look at your data there. Here's your banking app, now your money is records in someone's database, and it's easy to cut off your access to it. And if you want a neon aesthetic... well, look at the shawarma signs reflected in the puddles at night.
 
@@ -205,31 +217,33 @@ In this respect, the most accurate cyberpunk film looks like the one with a mini
 
 In the 21st century, this "more realistic" line was continued by the series «Mr. Robot». It's also about "capitalism and hackers", but instead of a future with androids, it's the world of the present. And it's a rare case where something "about hacking" isn't made [in the spirit](https://www.youtube.com/watch?v=Eme5A7qZ37k) of "a hacker breaks into the Pentagon in a minute while getting a blowjob". The goal here was to "show infosec realistically", and they found experienced consultants. As a result, the series won fans among real security professionals, who examined every moment with a screen in the frame under a magnifying glass and stayed satisfied with what they saw instead of throwing slippers.
 
-Against this background, neon, synthesizers and words like "cyberspace" took on a retro tinge. Often ironic and exaggerated, as in the parody retro film «[Kung Fury](https://www.youtube.com/watch?v=bS5P_LAqiVg)», where a character named Hackerman HACKS TIME. As in: obviously, nowadays such "hacking" can't be taken seriously; it stayed in history next to the keytar and the mullet, but we love this silly stuff we grew up on, and now we want to post-ironically turn every knob all the way up.
+Against this background, neon, synthesizers and words like "cyberspace" took on a retro tinge. Often ironic and exaggerated, as in the parody retro film «[Kung Fury](https://www.youtube.com/watch?v=bS5P_LAqiVg)», where a character named Hackerman HACKS TIME. The authors seem to wink: obviously, nowadays such "hacking" can't be taken seriously; it stayed in history next to the keytar and the mullet. But we all grew up on this silly stuff, we love it in our own way, and now we want to post-ironically turn every knob all the way up.
 
-All of this was reflected in music too. Genres like vaporwave emerged, deliberately exploiting nostalgia for a (partly imaginary) past. Vaporwave is usually too relaxed to count as cyberpunk, but there are overlaps: for example, the music of the project 2814 was called "dreampunk" and described as "like a night drive along a highway of a dreamed cyber-future".
+All of this was reflected in music too. Genres like vaporwave emerged, deliberately exploiting nostalgia for a (partly imaginary) past. Vaporwave is usually too relaxed to count as cyberpunk. But there are some overlaps: for example, the music of the project 2814 was called "dreampunk" and described as "like a night drive along a highway of a dreamed cyber-future".
 
 https://www.youtube.com/watch?v=F9L4q-0Pi4E
 
 Closer still are terms like "synthwave" and, especially, "darksynth". The combination of "dark" and "synthesizers" has come up in this text before, but this time it's not about EBM. The names most often linked to "cyberpunk" here are the French Perturbator and Carpenter Brut and the American Dance with the Dead.
 
-They all use the legacy of the 80s, but make it harsher and more modern. And at the same time, in my view, they sound both ironic and not. When I see that an artist called Perturbator has a release called «Sexualizer», I feel: "I hope he isn't serious? It sounds as kitschy as if an artist called Terminator released a track called Penetrator." But then I put on the track itself and feel quite ready to listen to it unironically (perhaps because it has no lyrics).
+They all use the legacy of the 80s, but make it more modern and harsher. And at the same time, in my view, they sound both ironic and not. When I see that an artist called Perturbator has a release called «Sexualizer», I feel: "I hope he isn't serious? It sounds as kitschy as if an artist called Terminator released a track called Penetrator." But then I put on the track itself and feel quite ready to listen to it unironically (perhaps because it has no lyrics).
 
 From the 80s legacy, Carpenter Brut draws on horror films as well as music; even his pseudonym refers to the director John Carpenter. "Low-budget" isn't a dirty word for him; B-movies interest him. And I feel his video «Turbo Killer» (2016) as "deliberate overkill"; no wonder he later teamed up with the director of Kung Fury.
 
 https://www.youtube.com/watch?v=er416Ad3R1g
 
-And personally, among "dark electronic music" I'm also won over by rhythmic music with a somewhat detached female voice: as if the beat calls you to the dance floor and the voice to the gallows, Eros and Thanatos at once. You could include a lot here, from Client to the Russian duo AIGEL. There's also Boy Harsher, for example, whom I know little about, and I suspect there's a whole range of bands with this combination that don't differ much and could be replaced by neural networks without anyone noticing, and I'd still like it, because the combination itself just presses some dopamine button in me.
+The words "dark" and "synth" can also end up side by side in descriptions of other contemporary bands that sound different, for example the Russian duo AIGEL. Ilya Baramia told me that when the band toured the US, people there associated them with the term "darkwave", which came as a surprise: "For us, 'darkwave' is something from the days of old post-punk." I asked what "cyberpunk music" is for him, and first he recalled the 90s releases of the Warp label, and then named many more, from Skrillex to the drift phonk artist (whatever that means) Kordhell.
 
 ---
 
 ## Answer 8: Generative music
 
-In the era of LLMs, many people started saying we've lived to see a kind of cyberpunk: artificial intelligence was always one of its key themes. So however you feel about AI-generated music, it's a cyberpunk phenomenon, and it has to be considered here.
+In the era of LLMs, many people started saying we've lived to see a kind of cyberpunk: artificial intelligence was always one of its key themes. And the debates about "human and machine" that arose back with Kraftwerk and synthesizers have entered a new round: "So now it's going to play for us by itself, is it?"
 
-The debates about "human and machine" that went on back in Kraftwerk's day are entering a new round. People are again discussing the questions they asked when synthesizers appeared: "So now it's going to play for us by itself, is it?"
+So however you feel about AI-generated music, it's a cyberpunk phenomenon, and it has to be considered here.
 
-That said, no "new Kraftwerk" are in sight yet. Instead, tracks from AI services like Suno are usually hated as "a slop machine parasitizing on human creativity". I don't exactly hate them, but to me most generated tracks sound boring and mediocre. Sure, if you put a hundred bands of one genre through a meat grinder, you can get the minced result of a "spherical cow in a vacuum": a hundred-and-first band that sounds like all hundred at once. And was there a shortage of those before?
+That said, no "new Kraftwerk" as such are in sight yet. Instead, tracks from AI services like Suno are often hated as "a slop machine parasitizing on human creativity".
+
+I don't exactly hate them, but to me most generated tracks sound boring and mediocre. Sure, if you put a hundred bands of one genre through a meat grinder, you can get the minced result of a "spherical cow in a vacuum": a hundred-and-first band that sounds like all hundred at once. And was there a shortage of those before?
 
 Among live musicians, too, many have always sounded so samey and formulaic that they might as well be neural networks, and I've always found them boring to listen to. Something unique is far more interesting, like the «Blade Runner» soundtrack. Of course, Vangelis was also inspired by other musicians, but he doesn't sound as if he mechanically calculated their average; on the contrary, others now calculate theirs from him. And how do you generate music of that level?
 
