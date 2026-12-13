@@ -30,7 +30,7 @@
     --glow: #221d18;                       /* centre of the background gradient */
     --wash: rgba(255, 255, 255, .06);      /* button and row fills on the page */
     --wash-strong: rgba(255, 255, 255, .11);
-    --card: rgba(18, 16, 14, .82);
+    --card: rgba(18, 16, 14, .9);          /* no backdrop blur: it would be redone every frame over the spinning record */
     --card-shadow: 0 18px 50px rgba(0,0,0,.45);
     --curtain: #0b0a09;
     color-scheme: dark;
@@ -91,12 +91,13 @@
   .deck .arm-layer { pointer-events: none; }
   .deck.over-band { cursor: pointer; }
   /* record box: centre (400,400), radius 360 inside the 1000x800 deck */
-  .record {
-    left: 4%; top: 5%; width: 72%; height: 90%;
-    perspective: 1600px;
-  }
-  .record .disc { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; }
+  .record { left: 4%; top: 5%; width: 72%; height: 90%; }
+  .record .disc { position: relative; width: 100%; height: 100%; }
   .record svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  /* what turns with the platter sits on its own layers, so the compositor rotates them
+     without repainting anything: the label and surface marks, and the strobe dots on the deck */
+  .record .spinner { position: absolute; inset: 0; will-change: transform; }
+  .deck > .strobe { inset: auto; left: 2.6%; top: 3.25%; width: 74.8%; height: 93.5%; will-change: transform; }
   /* preview card: appears over the turntable once the needle is down */
   .stage { position: relative; }
   .preview {
@@ -104,7 +105,6 @@
     display: grid; grid-template-columns: 76px 1fr; gap: 14px; align-items: start;
     padding: 14px 16px 14px 14px; border-radius: 14px;
     background: var(--card); border: 1px solid var(--line);
-    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
     box-shadow: var(--card-shadow);
     opacity: 0; transform: translateY(10px); pointer-events: none;
     transition: opacity .35s ease, transform .35s ease;
@@ -132,7 +132,7 @@
      the record page is for picking a track, the songs themselves are in the posts */
   .preview .pv-progress { height: 3px; margin: 8px 0 0; border-radius: 2px; background: var(--line); overflow: hidden; }
   .preview .pv-progress[hidden] { display: none; }
-  .preview .pv-progress i { display: block; height: 100%; width: 0; background: var(--accent); }
+  .preview .pv-progress i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .25s linear; }
   .preview .pv-over { margin: 0 0 8px; color: var(--ink); font-size: .85rem; }
   .preview .pv-over[hidden] { display: none; }
   .preview.over .pv-read { animation: pv-beckon 1.8s ease-in-out infinite; }
@@ -173,7 +173,7 @@
       transparent 180deg, rgba(255,255,255,.07) 202deg, transparent 232deg);
     -webkit-mask: radial-gradient(circle, transparent 33%, #000 33.6%, #000 97.5%, transparent 98%);
             mask: radial-gradient(circle, transparent 33%, #000 33.6%, #000 97.5%, transparent 98%);
-    mix-blend-mode: screen;
+    /* plain white over the disc: the same result "screen" would give, without a blend redone every frame */
   }
   .band-hl { fill: var(--accent); opacity: 0; transition: opacity .18s; }
   .band-hl.on { opacity: .16; }
@@ -272,7 +272,6 @@
         </defs>
         <rect x="8" y="8" width="984" height="784" rx="30" fill="url(#plinth)" stroke="rgba(255,255,255,.07)"/>
         <circle cx="400" cy="400" r="378" fill="url(#platter)"/>
-        <g id="strobe"></g>
         <circle cx="850" cy="130" r="56" fill="#141210" stroke="rgba(255,255,255,.08)"/>
         <circle cx="850" cy="130" r="40" fill="url(#metal)"/>
         <g id="armrest"></g>
@@ -293,21 +292,26 @@
         </g>
       </svg>
 
+      <!-- strobe dots around the platter's rim, turning with it (centred on the record, 400,400) -->
+      <svg viewBox="-374 -374 748 748" class="strobe" id="strobe" aria-hidden="true"></svg>
+
       <!-- the disc flips as a whole; only its label and surface marks spin.
            Keep circular grooves still to avoid shimmer from rotating subpixel lines. -->
       <div class="record">
         <div class="disc" id="disc">
-          <svg viewBox="-360 -360 720 720" id="recordSvg" aria-hidden="true">
+          <svg viewBox="-360 -360 720 720" aria-hidden="true">
+            <circle r="360" fill="#0b0b0b"/>
+            <g id="grooves"></g>
+            <g id="highlights"></g>
+          </svg>
+          <div class="spinner" id="spin">
+          <svg viewBox="-360 -360 720 720" aria-hidden="true">
             <defs>
               <!-- the cover is the circle's fill, so it can never be painted as a bare square -->
               <pattern id="labelPat" width="1" height="1" patternContentUnits="objectBoundingBox">
                 <image id="labelCoverImg" width="1" height="1" preserveAspectRatio="xMidYMid slice"/>
               </pattern>
             </defs>
-            <circle r="360" fill="#0b0b0b"/>
-            <g id="grooves"></g>
-            <g id="highlights"></g>
-            <g id="spin">
             <g id="surfaceMarks"></g>
             <g id="label">
               <circle r="118" id="labelBg" style="fill: var(--accent)"/>
@@ -327,8 +331,8 @@
               <text x="18" y="72" font-size="9" letter-spacing="1" fill="rgba(255,255,255,.7)" font-family="system-ui">℗ 2026</text>
               <circle r="7" fill="#d8d8d4"/>
             </g>
-            </g>
           </svg>
+          </div>
           <div class="sheen"></div>
         </div>
       </div>
@@ -414,7 +418,7 @@ const el = (tag, attrs, parent) => {
 const state = {
   side: 'A', bands: [],
   angle: REST_ANGLE, lift: 0,          // lift: 0 = resting/playing on surface, 1 = raised
-  spin: 0, speed: 12, targetSpeed: 12, // platter, degrees and degrees/second (idle: a slow turn)
+  speed: 12, targetSpeed: 12,          // platter, degrees/second (idle: a slow turn)
   playing: -1, r: R_REST, hover: -1,
 };
 
@@ -539,8 +543,13 @@ addEventListener('load', () => (window.requestIdleCallback || setTimeout)(() =>
   Object.values(SIDES).forEach(s => s.tracks.forEach(t => loadCover(IMG + t.cover)))));
 
 // ---------- tonearm ----------
+// redrawn only when the arm has moved: its shadow is blurred, and the blur is redone with every redraw
+let armDrawn = '';
 function renderArm() {
   const lift = state.lift;
+  const key = state.angle.toFixed(3) + ' ' + lift.toFixed(3);
+  if (key === armDrawn) return;
+  armDrawn = key;
   $('arm').setAttribute('transform',
     `rotate(${state.angle.toFixed(3)} ${P.x} ${P.y}) translate(${P.x} ${P.y}) scale(${1 + 0.018 * lift})`);
   $('armShadow').setAttribute('transform',
@@ -552,7 +561,7 @@ function drawStatic() {
   const s = $('strobe');
   for (let k = 0; k < 120; k++) {
     const a = k / 120 * Math.PI * 2;
-    el('circle', { cx: (C.x + 371 * Math.cos(a)).toFixed(1), cy: (C.y + 371 * Math.sin(a)).toFixed(1), r: 2.2, fill: 'rgba(255,255,255,.18)' }, s);
+    el('circle', { cx: (371 * Math.cos(a)).toFixed(1), cy: (371 * Math.sin(a)).toFixed(1), r: 2.2, fill: 'rgba(255,255,255,.18)' }, s);
   }
   // arm rest post, under the parked arm
   const a = REST_ANGLE * Math.PI / 180;
@@ -566,7 +575,8 @@ const ease = {
   out: k => 1 - (1 - k) * (1 - k),
   in: k => k * k,
 };
-function tween(ms, fn, e = ease.inOut) {
+function tween(ms, f, e = ease.inOut) {
+  const fn = k => { f(k); renderArm(); };
   return new Promise(res => {
     if (reduced || ms <= 0) { fn(1); res(); return; }
     const t0 = performance.now();
@@ -608,7 +618,7 @@ async function request(action) {
 async function playTrack(i, fast) {
   if (state.playing === i && state.lift === 0) return;
   sound.init();
-  state.targetSpeed = PLAY;
+  setSpeed(PLAY);
   if (state.lift < 1) await liftUp(fast);   // (and the song stops with the crackle)
   state.playing = -1; setHover(state.hover); hidePreview();
   const b = state.bands[i];
@@ -625,13 +635,13 @@ async function playTrack(i, fast) {
 }
 
 async function stopPlay() {
-  if (state.angle === REST_ANGLE && state.lift === 0) { state.targetSpeed = IDLE; return; }
+  if (state.angle === REST_ANGLE && state.lift === 0) { setSpeed(IDLE); return; }
   hidePreview();
   await liftUp();
   state.playing = -1; setHover(state.hover);
   await swingTo(REST_ANGLE);
   await lower(false);
-  state.targetSpeed = IDLE;
+  setSpeed(IDLE);
 }
 
 function newestTrack(side) {
@@ -654,7 +664,7 @@ async function cueNewest() {
 async function flip() {
   await stopPlay();
   const disc = $('disc');
-  const turn = (a, b, e) => tween(420, k => disc.style.transform = `rotateY(${a + (b - a) * k}deg)`, e);
+  const turn = (a, b, e) => tween(420, k => disc.style.transform = `perspective(1600px) rotateY(${a + (b - a) * k}deg)`, e);
   await turn(0, 90, ease.in);
   state.side = state.side === 'A' ? 'B' : 'A';
   document.body.dataset.side = state.side;
@@ -664,26 +674,38 @@ async function flip() {
   await cueNewest();
 }
 
-// ---------- main loop: platter spin, groove tracking ----------
-const spinEl = $('spin');
-let last = performance.now();
-function frame(t) {
-  const dt = Math.min(0.05, (t - last) / 1000); last = t;
-  state.speed += (state.targetSpeed - state.speed) * Math.min(1, dt * (state.targetSpeed > state.speed ? 1.6 : 0.9));
-  state.spin = (state.spin + state.speed * dt) % 360;
-  if (!reduced) {
-    spinEl.setAttribute('transform', `rotate(${state.spin.toFixed(2)} 0 0)`);
-    $('strobe').setAttribute('transform', `rotate(${state.spin.toFixed(2)} ${C.x} ${C.y})`);
-  }
-  // while playing, the stylus slowly follows the groove inward
-  if (state.playing >= 0 && !running) {
-    const b = state.bands[state.playing];
-    state.r = Math.max(b.ri + 2, state.r - (b.ro - b.ri) / 180 * dt);
-    state.angle = angleForRadius(state.r);
-  }
-  renderArm();
-  requestAnimationFrame(frame);
+// ---------- platter spin, groove tracking ----------
+// The platter turns on the compositor: one endless turn at 1°/s, run at the platter's speed through
+// playbackRate. No script runs frame by frame, except while the speed eases toward a new target.
+const turning = reduced ? [] : [$('spin'), $('strobe')].map(e =>
+  e.animate([{ transform: 'rotate(0deg)' }, { transform: 'rotate(360deg)' }], { duration: 360000, iterations: Infinity }));
+const applySpeed = () => turning.forEach(a => a.playbackRate = state.speed);
+let ramping = false, last = 0;
+function setSpeed(v) {
+  state.targetSpeed = v;
+  if (ramping) return;
+  ramping = true; last = performance.now();
+  requestAnimationFrame(ramp);
 }
+function ramp(t) {
+  const dt = Math.max(0, Math.min(0.05, (t - last) / 1000)); last = t;
+  state.speed += (state.targetSpeed - state.speed) * Math.min(1, dt * (state.targetSpeed > state.speed ? 1.6 : 0.9));
+  if (Math.abs(state.targetSpeed - state.speed) < 0.2) state.speed = state.targetSpeed;
+  applySpeed();
+  if (state.speed !== state.targetSpeed) requestAnimationFrame(ramp); else ramping = false;
+}
+
+// while playing, the stylus slowly follows the groove inward: a fraction of a pixel a second,
+// so a few steps a second are enough
+let lastTrack = performance.now();
+setInterval(() => {
+  const now = performance.now(), dt = Math.min(0.5, (now - lastTrack) / 1000); lastTrack = now;
+  if (state.playing < 0 || running || document.hidden) return;
+  const b = state.bands[state.playing];
+  state.r = Math.max(b.ri + 2, state.r - (b.ro - b.ri) / 180 * dt);
+  state.angle = angleForRadius(state.r);
+  renderArm();
+}, 250);
 
 // ---------- pointer on the record ----------
 const deck = $('deck');
@@ -827,11 +849,9 @@ const sound = (() => {
         if (!songWanted || !crackleNode) return;
         const el = song = new Audio(songWanted);
         el.volume = 0;
-        (function tick() {   // the progress bar, while this one is the song
-          if (song !== el) return;
-          if (el.duration) api.on.progress(el.currentTime / el.duration);
-          requestAnimationFrame(tick);
-        })();
+        el.addEventListener('timeupdate', () => {   // the progress bar, while this one is the song (a few times a second; CSS smooths it)
+          if (song === el && el.duration) api.on.progress(el.currentTime / el.duration);
+        });
         song.play().then(() => {
           fadeTo(song, SONG_VOL, 1400);
           const t = ctx.currentTime;
@@ -955,7 +975,8 @@ drawRecord();
 drawTracklist();
 if (state.playing < 0) { state.angle = cueAngle(); state.lift = 1; }
 restoreFromHash();
-requestAnimationFrame(frame);
+applySpeed();
+renderArm();
 </script>
 </body>
 </html>
