@@ -397,6 +397,8 @@
 
   point(mode);
   document.addEventListener('lp-cyber', () => point(mode));
+  // the blue pill taken: the knob says where light and dark are switched now
+  document.addEventListener('lp-knob-hint', () => showLabel(2600));
   knob.addEventListener('click', () => {
     const next = MODES[(MODES.indexOf(cyber() ? 'cyber' : mode) + 1) % MODES.length];
     showLabel(1400);

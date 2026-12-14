@@ -21,7 +21,7 @@ A lot has already been written about this genre, including [by me](../cyberpunk2
 
 But what does it sound like? What can be called "cyberpunk music"? I think it's an interesting question with no single "right answer". So I picked eight different answers and described them all.
 
-*If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the boring standard look with a light theme. But if you'd rather fall down the rabbit hole instead, the most atmospheric way to read this post is this: in a dark room, open this page on a computer in full screen and choose the red one. And if everything's fine as it is, you can just ignore the pills and keep reading.*
+*If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the boring standard look of the site (no animations, with light and dark modes to switch between). But if you'd rather fall down the rabbit hole instead, the most atmospheric way to read this post is this: in a dark room, open this page on a computer in full screen and choose the red one. And if everything's fine as it is, you can just ignore the pills and keep reading.*
 
 
 {{pills}}

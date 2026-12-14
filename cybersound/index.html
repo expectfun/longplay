@@ -531,6 +531,8 @@
 
   point(mode);
   document.addEventListener('lp-cyber', () => point(mode));
+  // the blue pill taken: the knob says where light and dark are switched now
+  document.addEventListener('lp-knob-hint', () => showLabel(2600));
   knob.addEventListener('click', () => {
     const next = MODES[(MODES.indexOf(cyber() ? 'cyber' : mode) + 1) % MODES.length];
     showLabel(1400);
@@ -578,7 +580,7 @@
 <p>Скоро выйдет сериал «Нейромант» по роману Уильяма Гибсона, так что главная книга всего жанра наконец получит экранизацию. А реальность тем временем стала «киберпанком, который мы заслужили». Вокруг искусственный интеллект, технокорпорации, взломы, дипфейки, роботы — и ощущение «high tech, low life».</p>
 <p>Про этот жанр уже написано многое, в том числе и <a href="../cyberpunk2020/">мной</a>. Но обычно его ассоциируют с чем-то визуальным: фильмами, аниме, видеоиграми. Понятно, «как он выглядит», и фото выше многие назовут «киберпанковским» (если не обращать внимание на название станции «Шелепиха»).</p>
 <p>А вот как он звучит? Что можно назвать «киберпанк-музыкой»? Думаю, что это интересный вопрос, на который нет одного «правильного ответа». Поэтому выбрал восемь разных вариантов и описал их все.</p>
-<p><em>Если анимации или тёмный фон мешают читать текст, можно взять синюю таблетку и вернуться к скучному стандартному оформлению со светлой темой. Но если хочется, наоборот, провалиться в кроличью нору, самый атмосферный вариант чтения поста такой: в тёмной комнате открыть на компьютере эту страницу в полноэкранном режиме и выбрать красную. А если всё устраивает как есть, можно просто проигнорировать таблетки и продолжать читать.</em></p>
+<p><em>Если анимации или тёмный фон мешают читать текст, можно взять синюю таблетку и вернуться к скучному стандартному оформлению сайта (без анимаций, с переключением светлого/тёмного режимов). Но если хочется, наоборот, провалиться в кроличью нору, самый атмосферный вариант чтения поста такой: в тёмной комнате открыть на компьютере эту страницу в полноэкранном режиме и выбрать красную. А если всё устраивает как есть, можно просто проигнорировать таблетки и продолжать читать.</em></p>
 <div class="pills" id="pills" role="group" aria-label="Синяя или красная таблетка">
   <button type="button" class="pill pill-blue" aria-pressed="false">
     <span class="capsule" aria-hidden="true"></span>
@@ -876,7 +878,12 @@
   document.addEventListener('lp-cyber-set', ev => set(ev.detail));
 
   // the blue pill: take it, or spit it out and come back to cyber
-  if (blue) blue.addEventListener('click', () => set(!on, on ? 'blue' : ''));
+  if (blue) blue.addEventListener('click', () => {
+    const taking = on;
+    set(!on, on ? 'blue' : '');
+    // awake on the normal page: the theme knob shows its position for a moment, where light and dark are now
+    if (taking) setTimeout(() => document.dispatchEvent(new Event('lp-knob-hint')), 700);
+  });
 
   // the red pill: black, the TV powers on to the dead channel's static, and the City; the reader finds the post
   // again where it waits there (data-hint-to: the listening booth, or the library terminal), the white rabbit leading.

@@ -531,6 +531,8 @@
 
   point(mode);
   document.addEventListener('lp-cyber', () => point(mode));
+  // the blue pill taken: the knob says where light and dark are switched now
+  document.addEventListener('lp-knob-hint', () => showLabel(2600));
   knob.addEventListener('click', () => {
     const next = MODES[(MODES.indexOf(cyber() ? 'cyber' : mode) + 1) % MODES.length];
     showLabel(1400);
@@ -579,7 +581,7 @@
 <p>В эту пятницу весь мир обсуждает <strong>Cyberpunk 2077</strong>.</p>
 <p>Выход этой игры вызвал новый всплеск интереса ко всему жанру киберпанка, поэтому захотелось отрефлексировать: что произошло с жанром за всё время его существования? Как он взаимосвязан с IT, и как на нём сказалось развитие IT? Почему громких киберпанк-произведений так давно не появлялось?</p>
 <p>Я люблю киберпанк уже почти двадцать лет (с тех пор, как в школе попался в руки журнал «Навигатор игрового мира» с текстом про него), когда-то зачитывался Уильямом Гибсоном — поэтому теперь захотел собрать воедино всё, что знаю и думаю по теме.</p>
-<p><em>Добавлено в 2026-м. Если анимации или тёмный фон мешают читать, можно взять синюю таблетку и вернуться к обычному оформлению со светлой темой. А если хочется провалиться в кроличью нору, лучше всего открыть страницу на компьютере в полноэкранном режиме, в тёмной комнате, и выбрать красную. Ну а если всё устраивает, таблетки можно просто проигнорировать.</em></p>
+<p><em>Добавлено в 2026-м. Если анимации или тёмный фон мешают читать текст, можно взять синюю таблетку и вернуться к скучному стандартному оформлению сайта (без анимаций, с переключением светлого/тёмного режимов). А если хочется провалиться в кроличью нору, лучше всего открыть страницу на компьютере в полноэкранном режиме, в тёмной комнате, и выбрать красную. Ну а если всё устраивает, таблетки можно просто проигнорировать.</em></p>
 <div class="pills" id="pills" role="group" aria-label="Синяя или красная таблетка">
   <button type="button" class="pill pill-blue" aria-pressed="false">
     <span class="capsule" aria-hidden="true"></span>
@@ -764,7 +766,12 @@
   document.addEventListener('lp-cyber-set', ev => set(ev.detail));
 
   // the blue pill: take it, or spit it out and come back to cyber
-  if (blue) blue.addEventListener('click', () => set(!on, on ? 'blue' : ''));
+  if (blue) blue.addEventListener('click', () => {
+    const taking = on;
+    set(!on, on ? 'blue' : '');
+    // awake on the normal page: the theme knob shows its position for a moment, where light and dark are now
+    if (taking) setTimeout(() => document.dispatchEvent(new Event('lp-knob-hint')), 700);
+  });
 
   // the red pill: black, the TV powers on to the dead channel's static, and the City; the reader finds the post
   // again where it waits there (data-hint-to: the listening booth, or the library terminal), the white rabbit leading.

@@ -19,7 +19,7 @@ The game's release has sparked a new wave of interest in the cyberpunk genre as 
 
 I've loved cyberpunk for almost twenty years (ever since, back in school, I got my hands on an issue of the Russian gaming magazine «Навигатор игрового мира» with an article about it), and I once devoured William Gibson's books, so now I wanted to pull together everything I know and think on the subject.
 
-*Added in 2026. If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the ordinary look with a light theme. But if you'd rather fall down the rabbit hole, open this page on a computer in full screen, in a dark room, and choose the red one. And if everything's fine as it is, you can just ignore the pills.*
+*Added in 2026. If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the boring standard look of the site (no animations, with light and dark modes to switch between). But if you'd rather fall down the rabbit hole, open this page on a computer in full screen, in a dark room, and choose the red one. And if everything's fine as it is, you can just ignore the pills.*
 
 {{pills}}
 

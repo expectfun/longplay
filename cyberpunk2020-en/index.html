@@ -531,6 +531,8 @@
 
   point(mode);
   document.addEventListener('lp-cyber', () => point(mode));
+  // the blue pill taken: the knob says where light and dark are switched now
+  document.addEventListener('lp-knob-hint', () => showLabel(2600));
   knob.addEventListener('click', () => {
     const next = MODES[(MODES.indexOf(cyber() ? 'cyber' : mode) + 1) % MODES.length];
     showLabel(1400);
@@ -581,7 +583,7 @@ them.</p>
 <p>This Friday, the whole world is talking about <strong>Cyberpunk 2077</strong>.</p>
 <p>The game's release has sparked a new wave of interest in the cyberpunk genre as a whole, so I wanted to reflect: what has happened to the genre over its entire existence? How is it connected to IT, and how has the development of IT affected it? Why haven't there been any big cyberpunk works for so long?</p>
 <p>I've loved cyberpunk for almost twenty years (ever since, back in school, I got my hands on an issue of the Russian gaming magazine «Навигатор игрового мира» with an article about it), and I once devoured William Gibson's books, so now I wanted to pull together everything I know and think on the subject.</p>
-<p><em>Added in 2026. If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the ordinary look with a light theme. But if you'd rather fall down the rabbit hole, open this page on a computer in full screen, in a dark room, and choose the red one. And if everything's fine as it is, you can just ignore the pills.</em></p>
+<p><em>Added in 2026. If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the boring standard look of the site (no animations, with light and dark modes to switch between). But if you'd rather fall down the rabbit hole, open this page on a computer in full screen, in a dark room, and choose the red one. And if everything's fine as it is, you can just ignore the pills.</em></p>
 <div class="pills" id="pills" role="group" aria-label="Blue pill or red pill">
   <button type="button" class="pill pill-blue" aria-pressed="false">
     <span class="capsule" aria-hidden="true"></span>
@@ -767,7 +769,12 @@ district of Moscow</figcaption></figure>
   document.addEventListener('lp-cyber-set', ev => set(ev.detail));
 
   // the blue pill: take it, or spit it out and come back to cyber
-  if (blue) blue.addEventListener('click', () => set(!on, on ? 'blue' : ''));
+  if (blue) blue.addEventListener('click', () => {
+    const taking = on;
+    set(!on, on ? 'blue' : '');
+    // awake on the normal page: the theme knob shows its position for a moment, where light and dark are now
+    if (taking) setTimeout(() => document.dispatchEvent(new Event('lp-knob-hint')), 700);
+  });
 
   // the red pill: black, the TV powers on to the dead channel's static, and the City; the reader finds the post
   // again where it waits there (data-hint-to: the listening booth, or the library terminal), the white rabbit leading.

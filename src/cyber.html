@@ -247,7 +247,12 @@
   document.addEventListener('lp-cyber-set', ev => set(ev.detail));
 
   // the blue pill: take it, or spit it out and come back to cyber
-  if (blue) blue.addEventListener('click', () => set(!on, on ? 'blue' : ''));
+  if (blue) blue.addEventListener('click', () => {
+    const taking = on;
+    set(!on, on ? 'blue' : '');
+    // awake on the normal page: the theme knob shows its position for a moment, where light and dark are now
+    if (taking) setTimeout(() => document.dispatchEvent(new Event('lp-knob-hint')), 700);
+  });
 
   // the red pill: black, the TV powers on to the dead channel's static, and the City; the reader finds the post
   // again where it waits there (data-hint-to: the listening booth, or the library terminal), the white rabbit leading.

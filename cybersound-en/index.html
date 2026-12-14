@@ -531,6 +531,8 @@
 
   point(mode);
   document.addEventListener('lp-cyber', () => point(mode));
+  // the blue pill taken: the knob says where light and dark are switched now
+  document.addEventListener('lp-knob-hint', () => showLabel(2600));
   knob.addEventListener('click', () => {
     const next = MODES[(MODES.indexOf(cyber() ? 'cyber' : mode) + 1) % MODES.length];
     showLabel(1400);
@@ -578,7 +580,7 @@
 <p>The «Neuromancer» series based on William Gibson's novel is coming out soon, so the main book of the whole genre is finally getting an adaptation. Meanwhile, reality has become "the cyberpunk we deserve" (as a Russian internet joke puts it). All around us are artificial intelligence, tech corporations, hacks, deepfakes, robots, and the feeling of "high tech, low life".</p>
 <p>A lot has already been written about this genre, including <a href="../cyberpunk2020-en/">by me</a>. But it's usually associated with something visual: films, anime, video games. It's clear "what it looks like", and many would call the photo above "cyberpunk" (if you ignore the station's name, «Шелепиха», Shelepikha).</p>
 <p>But what does it sound like? What can be called "cyberpunk music"? I think it's an interesting question with no single "right answer". So I picked eight different answers and described them all.</p>
-<p><em>If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the boring standard look with a light theme. But if you'd rather fall down the rabbit hole instead, the most atmospheric way to read this post is this: in a dark room, open this page on a computer in full screen and choose the red one. And if everything's fine as it is, you can just ignore the pills and keep reading.</em></p>
+<p><em>If the animations or the dark background get in the way of reading, you can take the blue pill and go back to the boring standard look of the site (no animations, with light and dark modes to switch between). But if you'd rather fall down the rabbit hole instead, the most atmospheric way to read this post is this: in a dark room, open this page on a computer in full screen and choose the red one. And if everything's fine as it is, you can just ignore the pills and keep reading.</em></p>
 <div class="pills" id="pills" role="group" aria-label="Blue pill or red pill">
   <button type="button" class="pill pill-blue" aria-pressed="false">
     <span class="capsule" aria-hidden="true"></span>
@@ -876,7 +878,12 @@
   document.addEventListener('lp-cyber-set', ev => set(ev.detail));
 
   // the blue pill: take it, or spit it out and come back to cyber
-  if (blue) blue.addEventListener('click', () => set(!on, on ? 'blue' : ''));
+  if (blue) blue.addEventListener('click', () => {
+    const taking = on;
+    set(!on, on ? 'blue' : '');
+    // awake on the normal page: the theme knob shows its position for a moment, where light and dark are now
+    if (taking) setTimeout(() => document.dispatchEvent(new Event('lp-knob-hint')), 700);
+  });
 
   // the red pill: black, the TV powers on to the dead channel's static, and the City; the reader finds the post
   // again where it waits there (data-hint-to: the listening booth, or the library terminal), the white rabbit leading.
