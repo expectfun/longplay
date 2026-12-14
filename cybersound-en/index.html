@@ -123,6 +123,23 @@
     background: radial-gradient(circle, var(--bg) 0 3px, var(--ink) 3.5px 6px, var(--line) 6.5px);
     opacity: .5;
   }
+  /* contents (toc: in the front matter): a quiet list of the sections after the intro, like the back of a sleeve */
+  nav.toc { margin: 2.2em 0 0; font: 15px/1.45 system-ui, -apple-system, sans-serif; }
+  nav.toc p { margin: 0 0 .7em; color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 2em; }
+  nav.toc li { margin: 0 0 .35em; break-inside: avoid; }
+  nav.toc a { display: flex; width: fit-content; color: var(--muted); text-decoration: none; transition: color .15s; }
+  nav.toc a:hover, nav.toc a:focus-visible { color: var(--ink); }
+  nav.toc .n { flex: none; width: 1.4em; color: var(--accent); font-variant-numeric: tabular-nums; }
+  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
+  /* with contents, each section heading has a # in the margin to link to it, shown on hover */
+  article h2 { position: relative; scroll-margin-top: 1em; }
+  .h-link {
+    position: absolute; right: 100%; padding-right: .3em; color: var(--muted); text-decoration: none;
+    font-weight: 400; opacity: 0; transition: opacity .15s;
+  }
+  article h2:hover .h-link, .h-link:focus-visible { opacity: .6; }
+  @media (hover: none) { .h-link { display: none; } }
   figure { margin: 1.8em 0; }
   /* capped at a 3:2 photo's height, so square covers don't tower over the text */
   figure img, article > p > img {
@@ -268,6 +285,8 @@
   :root[data-cyber] article h2 { font-size: 1.25em; }
   :root[data-cyber] article h3 { font-size: 1.05em; }
   :root[data-cyber] article h2::before { content: "// "; color: var(--accent); text-shadow: 0 0 12px rgba(255, 46, 136, .6); }
+  :root[data-cyber] nav.toc { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-size: 13px; }
+  :root[data-cyber] nav.toc p { color: var(--neon); letter-spacing: .2em; }
   :root[data-cyber] article a { text-decoration-color: var(--neon); }
   :root[data-cyber] article a:hover { color: var(--neon); }
   :root[data-cyber] article blockquote {
@@ -552,7 +571,7 @@
 </span>
   </div>
 
-  <header class="post-head">
+  <header class="post-head" id="top">
     <h1>What Does Cyberpunk Sound Like?</h1>
     <p class="year">2026</p>
     <p class="notice">Machine-translated, not yet reviewed by the author.</p>
@@ -578,8 +597,10 @@
   <p class="pills-stay">Or take neither: keep scrolling and you stay right here.</p>
 </div>
 
+<nav class="toc" aria-label="Contents"><p>Contents</p>
+<ol><li><a href="#top"><span class="n"></span>Intro</a></li><li><a href="#answer-1-soundtracks"><span class="n">1</span>Soundtracks</a></li><li><a href="#answer-2-early-electronic-music-up-to-the-late-1970s"><span class="n">2</span>Early electronic music</a></li><li><a href="#answer-3-hard-electronic-music-from-the-1980s"><span class="n">3</span>Hard electronic music</a></li><li><a href="#answer-4-a-concept-rock-album-billy-idol-cyberpunk-1993"><span class="n">4</span>Billy Idol, «Cyberpunk»</a></li><li><a href="#answer-5-a-concept-electronic-album-the-future-sound-of-london-dead-cities-1996"><span class="n">5</span>FSOL, «Dead Cities»</a></li><li><a href="#answer-6-a-concept-hip-hop-album-deltron-3030-deltron-3030-2000"><span class="n">6</span>Deltron 3030</a></li><li><a href="#answer-7-darksynth-and-the-like-from-the-2000s"><span class="n">7</span>Darksynth</a></li><li><a href="#answer-8-generative-music"><span class="n">8</span>Generative music</a></li><li><a href="#finale-what-this-post-generated"><span class="n"></span>Finale</a></li></ol></nav>
 <hr />
-<h2 id="answer-1-soundtracks">Answer 1: Soundtracks</h2>
+<h2 id="answer-1-soundtracks">Answer 1: Soundtracks<a class="h-link" href="#answer-1-soundtracks" aria-label="Link to this section">#</a></h2>
 <p>Since cyberpunk is best known from films, their music is the obvious candidate. What comes to mind first is the music the film composer Vangelis wrote for «Blade Runner» (1982). It's considered an acknowledged masterpiece, it has its own recognizable style, and I simply love it myself.</p>
 <p>The film is known for its "atmosphere": flying cars drift unhurriedly between emptied-out skyscrapers with glowing advertisements. A lot of 1940s noir was added to the science fiction here: a harsh world and a femme fatale, deep shadows and cigarette smoke, a laconic hero on the trail of criminals. Sitting alone, he pours himself whiskey… and uses a futuristic voice interface.</p>
 <p>This scene is interesting to rewatch in 2026, because now I often give tasks to AI agents out loud myself. The film's soundtrack opens with exactly these voice commands and the sounds of the computer system, woven into the music:</p>
@@ -597,7 +618,7 @@
 <p>Something similar goes for the film «Hackers» and the game «Wipeout». Both gathered tracks by 90s British electronic acts like Orbital, Underworld and Leftfield, who mattered in their own right, but for some people ended up associated with that particular work.</p>
 <p>And personally, I also like the electronic music from the game «Cyberpunk 2077». The game itself is inspired by classic cyberpunk like «Blade Runner», but the soundtrack is almost the opposite of Vangelis. Where he has pensive ambient with track titles like «Tears in Rain», here a lot sounds harsh, dirty and energetic, with titles like «<a href="https://www.youtube.com/watch?v=rie_ijfztgk">Scavengers</a>».</p>
 <hr />
-<h2 id="answer-2-early-electronic-music-up-to-the-late-1970s">Answer 2: "Early" electronic music (up to the late 1970s)</h2>
+<h2 id="answer-2-early-electronic-music-up-to-the-late-1970s">Answer 2: "Early" electronic music (up to the late 1970s)<a class="h-link" href="#answer-2-early-electronic-music-up-to-the-late-1970s" aria-label="Link to this section">#</a></h2>
 <p>And if not soundtracks, then what?</p>
 <p>Another obvious guess: electronic music in general. For a technological genre, "technological" music, made on the principle of "press a button" rather than "pluck a string".</p>
 <p>Here it's interesting to go chronologically. Today some people may hear the words "electronic music" as "banal thumping club beats", and then what does cyberpunk have to do with it? But when it was just emerging, things were different.</p>
@@ -616,7 +637,7 @@
 
 <p>Numan isn't often remembered now, and hardly anyone needs his later albums. But the 80s synth wave that eclipsed him was partly inspired by him.</p>
 <hr />
-<h2 id="answer-3-hard-electronic-music-from-the-1980s">Answer 3: Hard electronic music (from the 1980s)</h2>
+<h2 id="answer-3-hard-electronic-music-from-the-1980s">Answer 3: Hard electronic music (from the 1980s)<a class="h-link" href="#answer-3-hard-electronic-music-from-the-1980s" aria-label="Link to this section">#</a></h2>
 <p>When electronic instruments became more affordable, the music made with them became truly mainstream, and synth hits thundered through the 80s. But although synth-pop owed a lot to Kraftwerk and Numan, here its path parted from cyberpunk's. Once any student could end up behind a synthesizer, dance songs like A-ha's «Take On Me» started appearing, which no longer had anything to do with science fiction thematically and sounded life-affirming.</p>
 <p>The world of cyberpunk is a troubled one. It's often described with the words "high tech, low life": technology has advanced, but people aren't better off. The social contract is broken and lawlessness reigns; there's crime on the streets, and the corporations run their own inhuman meat grinder.</p>
 <p>So while people danced to the Pet Shop Boys, cyberpunk clearly called for electronic music, but a <em>different</em> kind. Hard, dirty, dark, dystopian. The kind that would sound right in the club Neo's acquaintances invite him to at the beginning of «The Matrix». And that kind was developing in the 80s too, it just got far less radio play. With its own sources of inspiration, like the band Suicide.</p>
@@ -631,7 +652,7 @@
 
 <p>In the 90s, people like KMFDM continued a similar line, and new "hard electronics" appeared too, like the "digital hardcore" of Atari Teenage Riot. And among newer music, I think of the bands Brutalismus 3000 and Bassvictim, which partly recall Crystal Castles. I don't know what they themselves would say about associations with cyberpunk, but they'd hardly argue that they make deliberately abrasive electronic music.</p>
 <hr />
-<h2 id="answer-4-a-concept-rock-album-billy-idol-cyberpunk-1993">Answer 4, a concept rock album: Billy Idol, «Cyberpunk» (1993)</h2>
+<h2 id="answer-4-a-concept-rock-album-billy-idol-cyberpunk-1993">Answer 4, a concept rock album: Billy Idol, «Cyberpunk» (1993)<a class="h-link" href="#answer-4-a-concept-rock-album-billy-idol-cyberpunk-1993" aria-label="Link to this section">#</a></h2>
 <p>Billy Idol started out in the 1970s as just a "punk" (no "cyber-"), but in the 1990s he released a concept album called «Cyberpunk». Critics panned it and fans didn't appreciate it; it scared off his old audience and didn't find a new one. But although it's still customary to mention it as tasteless, I like it unironically.</p>
 <figure><img src="../images/cybersound/idol.jpg" alt="" loading="lazy"></figure>
 
@@ -647,7 +668,7 @@
 
 <p>As they say, some men just want to watch the world burn.</p>
 <hr />
-<h2 id="answer-5-a-concept-electronic-album-the-future-sound-of-london-dead-cities-1996">Answer 5, a concept electronic album: The Future Sound of London, «Dead Cities» (1996)</h2>
+<h2 id="answer-5-a-concept-electronic-album-the-future-sound-of-london-dead-cities-1996">Answer 5, a concept electronic album: The Future Sound of London, «Dead Cities» (1996)<a class="h-link" href="#answer-5-a-concept-electronic-album-the-future-sound-of-london-dead-cities-1996" aria-label="Link to this section">#</a></h2>
 <p>I love this album, but I don't even know how to describe it. It sounds like...</p>
 <p>Like cyberpunk.</p>
 <div class="yt" data-id="1lTseaEvDSQ"><img src="https://i.ytimg.com/vi/1lTseaEvDSQ/hqdefault.jpg" alt="" loading="lazy"><button type="button" aria-label="Play video"></button></div>
@@ -667,7 +688,7 @@
 <p>The title track opens with the line "I've killed a man, a man who looked like me", a sample from the film «Deep Cover» (1992). I haven't seen it, but apparently it's Laurence Fishburne who says it. It was three years before «The Matrix» came out and Fishburne entered the cyberpunk canon as Morpheus. In a sense, The Future Sound of London really did turn out to be "the sound of the future", anticipating it.</p>
 <p>At the same time, they're flesh of the flesh of all 1990s British electronic music, which experimented in every way imaginable. FSOL's track «We Have Explosive», say, brings to mind Aphex Twin's «Ventolin», released a year earlier and deliberately as uncomfortable as possible. And if you think of the other "electronic Brits" of the 90s, from the hooligans The Prodigy to the brainiacs Autechre, does the word "cyberpunk" apply to them? Probably far less than to FSOL, but to some extent, yes. And if you also think of later Brits like Burial...</p>
 <hr />
-<h2 id="answer-6-a-concept-hip-hop-album-deltron-3030-deltron-3030-2000">Answer 6, a concept hip-hop album: Deltron 3030, «Deltron 3030» (2000)</h2>
+<h2 id="answer-6-a-concept-hip-hop-album-deltron-3030-deltron-3030-2000">Answer 6, a concept hip-hop album: Deltron 3030, «Deltron 3030» (2000)<a class="h-link" href="#answer-6-a-concept-hip-hop-album-deltron-3030-deltron-3030-2000" aria-label="Link to this section">#</a></h2>
 <p>Deltron 3030 is something like "Gorillaz before Gorillaz". It has three members: Del the Funky Homosapien raps, Dan the Automator handles the beats, Kid Koala is the turntablist. When they got together to record the album, they brought in Damon Albarn for one song. And when, a bit later, Albarn started the "gorillas" himself, he brought in all three to record the debut album, and in places it came out similar to that very joint song of theirs, «Time Keeps On Slipping».</p>
 <figure><img src="../images/cybersound/deltron.jpg" alt="" loading="lazy"></figure>
 
@@ -683,7 +704,7 @@
 
 <p>And I'll mention one more hip-hop track. Run the Jewels usually rap not about the future but about the social problems of present-day capitalism. But in principle, add neon and implants to that and you get a cyberpunk world with a broken social contract, brutality and corporations. And once it actually happened: when they recorded the song <a href="https://www.youtube.com/watch?v=YAVvwv-YSJ4">«No Save Point»</a> for the game Cyberpunk 2077.</p>
 <hr />
-<h2 id="answer-7-darksynth-and-the-like-from-the-2000s">Answer 7: Darksynth and the like (from the 2000s)</h2>
+<h2 id="answer-7-darksynth-and-the-like-from-the-2000s">Answer 7: Darksynth and the like (from the 2000s)<a class="h-link" href="#answer-7-darksynth-and-the-like-from-the-2000s" aria-label="Link to this section">#</a></h2>
 <p>Most of the albums and films mentioned above appeared in the 20th century. By its end, many expected change from the year 2000, and the cyberpunk film «Strange Days» is set in the last days of 1999. So what happened to the genre (not only in music) after that watershed year?</p>
 <p>Few new big works appeared, and the old ones began to look nostalgically dated. In the 80s people could imagine the 21st century as drenched in neon, but when that century arrived, neon came to be associated with the 80s instead. At first the genre was "about the future", and then it became "about the future as it was imagined in the past".</p>
 <p>And in some respects it was imagined correctly: computer technology and megacorporations really did play an ever larger role, and far from always a positive one. But it happened without hordes of flashy replicants and implants. It all turned out more mundane: here's your cloud storage subscription, now pay rent for your virtual corner, and we'll be able to look at your data there. Here's your banking app, now your money is records in someone's database, and it's easy to cut off your access to it. And if you want a neon aesthetic... well, look at the shawarma signs reflected in the puddles at night.</p>
@@ -702,7 +723,7 @@
 
 <p>The words "dark" and "synth" can also end up side by side in descriptions of other contemporary bands that sound different, for example the Russian duo AIGEL. Ilya Baramia told me that when the band toured the US, people there associated them with the term "darkwave", which came as a surprise: "For us, 'darkwave' is something from the days of old post-punk." I asked what "cyberpunk music" is for him, and first he recalled the 90s releases of the Warp label, and then named many more, from Skrillex to the drift phonk artist (whatever that means) Kordhell.</p>
 <hr />
-<h2 id="answer-8-generative-music">Answer 8: Generative music</h2>
+<h2 id="answer-8-generative-music">Answer 8: Generative music<a class="h-link" href="#answer-8-generative-music" aria-label="Link to this section">#</a></h2>
 <p>In the era of LLMs, many people started saying we've lived to see a kind of cyberpunk: artificial intelligence was always its most important theme. And AI music generation services like Suno have stirred up the debates about "human and machine" that arose back with Kraftwerk and synthesizers: "So now it's going to play for us by itself, is it?" So however you feel about generated music, it's a cyberpunk phenomenon that needs to be thought through.</p>
 <p>Some hate it: "Suno is a slop machine parasitizing on human creativity". Others call them Luddites: this is the future, they say, and you're too blinkered to see it, just as people at first criticized every new genre (jazz, rock, electronic music).</p>
 <p>(There are debates around generated texts too, so a disclaimer: I don't like them, and this text was written entirely by hand, but I used AI before writing it for research and after writing it for editing.)</p>
@@ -745,7 +766,7 @@
 <p>«Working as Intended» has all of that: it's a vivid warning song about the social dangers of AI. A breakdown of its lyrics even appeared on a channel that specialized in ordinary songs by live musicians. It quickly became obvious to me: here a person either wrote the lyrics entirely themselves or steered the LLM very carefully to get something other than standard slop. Later the author confirmed it: "Lyrics are significantly human (though AI-assisted)".</p>
 <p>An AI singer chewing human ideas about AI into a song… what could be more self-referential and more cyberpunk?</p>
 <p>Here's what, I think: feeding the draft of this post to a language model and saying "make a cyberpunk song with this in mind, and have Claudia perform it". That's what I tried to do, as a parting shot.</p>
-<h2 id="finale-what-this-post-generated">Finale: what this post generated</h2>
+<h2 id="finale-what-this-post-generated">Finale: what this post generated<a class="h-link" href="#finale-what-this-post-generated" aria-label="Link to this section">#</a></h2>
 <p>I gave an LLM this whole text as input, essentially turning it into one huge prompt. For a pure experiment in "what will the AI decide to make", it would probably be ideal not to state in this post any wishes about "how the song itself should sound". But I did end up with a few wishes:</p>
 <p>I wanted the tension to build gradually to a climax instead of the standard verse-chorus. I wanted English as the main language, but with the model free to use others too (Russian, Arabic, Turkish, whatever). I wanted both singing and fast hip-hop rapping with alliteration. Dark electronic music with female vocals. A video using the AI singer from claudia.gallery, with something happening in it all the time.</p>
 <p>The main model in the project was Opus 5.5: it ran the process and wrote the lyrics. The music was made with the Suno service, and for video generation I gave Opus access to the inexpensive video model MiniMax H3 Max Turbo and a $10 budget. Here's the result:</p>

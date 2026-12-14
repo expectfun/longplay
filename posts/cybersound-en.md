@@ -6,6 +6,7 @@ theme: cyber
 rain: "HAPPY BIRTHDAY SASHA | С ДНЁМ РОЖДЕНИЯ САША | お誕生日おめでとう サーシャ | 生日快乐 萨沙 | 생일 축하해 사샤 | عيد ميلاد سعيد يا ساشا | יום הולדת שמח סשה | ΧΡΟΝΙΑ ΠΟΛΛΑ ΣΑΣΑ"
 author: Eugene Trifonov
 cover: ../images/cybersound/01.jpg
+toc: "Intro | 1 Soundtracks | 2 Early electronic music | 3 Hard electronic music | 4 Billy Idol, «Cyberpunk» | 5 FSOL, «Dead Cities» | 6 Deltron 3030 | 7 Darksynth | 8 Generative music | Finale"
 teaser: "This topic feels timely in 2026: while the «Neuromancer» series is getting ready for release, reality has become "the cyberpunk we deserve"."
 translation: machine
 ---
@@ -24,6 +25,8 @@ But what does it sound like? What can be called "cyberpunk music"? I think it's 
 
 
 {{pills}}
+
+{{toc}}
 
 ---
 

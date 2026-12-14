@@ -29,6 +29,7 @@ UI = {
         'fragment_over': 'Это был фрагмент. Песня целиком и другие треки\u00a0— в посте.', 'close': 'Закрыть', 'min': 'мин', 'sound': 'Звук', 'stop': 'Остановить и поднять иглу',
         'note': 'Выберите название или опустите иглу на пластинку, чтобы послушать превью трека. '
                 'Ширина дорожки зависит от времени чтения поста.',
+        'toc': 'Содержание', 'h_link': 'Ссылка на этот раздел',
         'knob': {'auto': 'авто', 'light': 'светлая', 'dark': 'тёмная', 'autoLong': 'авто, как в системе',
                  'aria': 'Тема: {mode}. Нажмите, чтобы переключить.'},
         # cyber posts: the knob's fourth position, and the pills after the intro
@@ -54,6 +55,7 @@ UI = {
         'fragment_over': 'That was a fragment. The full song and more tracks are in the post.', 'close': 'Close', 'min': 'min', 'sound': 'Sound', 'stop': 'Stop and lift the needle',
         'note': "Pick a title or place the needle on the record to preview a track. "
                 "Band width follows each post's reading time.",
+        'toc': 'Contents', 'h_link': 'Link to this section',
         'knob': {'auto': 'auto', 'light': 'light', 'dark': 'dark', 'autoLong': 'auto, follows the system',
                  'aria': 'Theme: {mode}. Click to change.'},
         'cyber': {'knob': 'cyber',
@@ -256,6 +258,33 @@ def cyber_parts(meta, lang):
     return {f'cyber_{n}': fill(PARTS['cyber'][n], text) for n in names}
 
 
+def contents(meta, body_html, lang):
+    """toc: in the front matter, short names for the post's sections (## headings) in order, separated by |;
+    a leading number is set apart ("1 Soundtracks | … | Finale"). One name more than there are sections is the
+    intro, first, back to the top of the page. The list goes where the post has a {{toc}} line, and with it each
+    section heading gets a # to link to it."""
+    if 'toc' not in meta:
+        return body_html.replace('<p>{{toc}}</p>', '')
+    ui = UI[lang]
+    heads = re.findall(r'<h2 id="([^"]+)">', body_html)
+    labels = [l.strip() for l in meta['toc'].split('|')]
+    assert len(labels) in (len(heads), len(heads) + 1), \
+        f'{meta["slug"]}: {len(labels)} toc names for {len(heads)} sections'
+    if len(labels) > len(heads):
+        heads = ['top'] + heads
+    items = []
+    for hid, label in zip(heads, labels):
+        num, name = re.match(r'(\d+\s+)?(.*)', label).groups()
+        items.append(f'<li><a href="#{hid}"><span class="n">{(num or "").strip()}</span>{html.escape(name)}</a></li>')
+    toc = (f'<nav class="toc" aria-label="{ui["toc"]}"><p>{ui["toc"]}</p>\n'
+           f'<ol>{"".join(items)}</ol></nav>')
+    body_html = re.sub(r'<h2 id="([^"]+)">(.*?)</h2>',
+                       lambda m: f'<h2 id="{m.group(1)}">{m.group(2)}'
+                                 f'<a class="h-link" href="#{m.group(1)}" aria-label="{ui["h_link"]}">#</a></h2>',
+                       body_html, flags=re.S)
+    return body_html.replace('<p>{{toc}}</p>', toc)
+
+
 def fill(template, values):
     for k, v in values.items():
         template = template.replace('{{' + k + '}}', v)
@@ -302,6 +331,7 @@ def build_post(meta, body, sides, pairs, posts):
     body_html = re.sub(r'href="#([^"]+)"', lambda m: f'href="#{anchor_id(m.group(1))}"', body_html)
     cyber = cyber_parts(meta, lang)
     body_html = body_html.replace('<p>{{pills}}</p>', cyber['cyber_pills'])
+    body_html = contents(meta, body_html, lang)
 
     # previous and next stay in this page's language
     def nav(j, rel):
