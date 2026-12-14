@@ -173,7 +173,7 @@ And «Dead Cities» is to me something like the dark twin brother of «Lifeforms
 
 The title track opens with the line "I've killed a man, a man who looked like me", a sample from the film «Deep Cover» (1992). I haven't seen it, but apparently it's Laurence Fishburne who says it. It was three years before «The Matrix» came out and Fishburne entered the cyberpunk canon as Morpheus. In a sense, The Future Sound of London really did turn out to be "the sound of the future", anticipating it.
 
-At the same time, they're flesh of the flesh of all 1990s British electronic music, which experimented in every way imaginable. FSOL's track «We Have Explosive», say, brings to mind Aphex Twin's «Ventolin», released a year earlier and deliberately as uncomfortable as possible. And if you think of the other "electronic Brits" of the 90s, from the hooligans The Prodigy to the brainiacs Autechre, does the word "cyberpunk" apply to them? Probably far less than to FSOL, but to some extent, yes.
+At the same time, they're flesh of the flesh of all 1990s British electronic music, which experimented in every way imaginable. FSOL's track «We Have Explosive», say, brings to mind Aphex Twin's «Ventolin», released a year earlier and deliberately as uncomfortable as possible. And if you think of the other "electronic Brits" of the 90s, from the hooligans The Prodigy to the brainiacs Autechre, does the word "cyberpunk" apply to them? Probably far less than to FSOL, but to some extent, yes. And if you also think of later Brits like Burial...
 
 ---
 
@@ -237,19 +237,25 @@ The words "dark" and "synth" can also end up side by side in descriptions of oth
 
 ## Answer 8: Generative music
 
-In the era of LLMs, many people started saying we've lived to see a kind of cyberpunk: artificial intelligence was always one of its key themes. And the debates about "human and machine" that arose back with Kraftwerk and synthesizers have entered a new round: "So now it's going to play for us by itself, is it?"
+In the era of LLMs, many people started saying we've lived to see a kind of cyberpunk: artificial intelligence was always its most important theme. And AI music generation services like Suno have stirred up the debates about "human and machine" that arose back with Kraftwerk and synthesizers: "So now it's going to play for us by itself, is it?" So however you feel about generated music, it's a cyberpunk phenomenon that needs to be thought through.
 
-So however you feel about AI-generated music, it's a cyberpunk phenomenon, and it has to be considered here.
+Some hate it: "Suno is a slop machine parasitizing on human creativity". Others call them Luddites: this is the future, they say, and you're too blinkered to see it, just as people at first criticized every new genre (jazz, rock, electronic music).
 
-That said, no "new Kraftwerk" as such are in sight yet. Instead, tracks from AI services like Suno are often hated as "a slop machine parasitizing on human creativity".
+(There are debates around generated texts too, so a disclaimer: I don't like them, and this text was written entirely by hand, but I used AI before writing it for research and after writing it for editing.)
 
-I don't exactly hate them, but to me most generated tracks sound boring and mediocre. Sure, if you put a hundred bands of one genre through a meat grinder, you can get the minced result of a "spherical cow in a vacuum": a hundred-and-first band that sounds like all hundred at once. And was there a shortage of those before?
+My own take when it comes to music is this. On the one hand, to me most generated tracks sound boring and "statistically average". Sure, if you put a hundred bands of one genre through a neural meat grinder, you can get the minced result of a "spherical cow in a vacuum": a hundred-and-first band that sounds like all hundred at once. But was there a shortage of those before? What's interesting isn't getting the millionth post-punk band singing about bleak commuter suburbs but, on the contrary, something unique.
 
-Among live musicians, too, many have always sounded so samey and formulaic that they might as well be neural networks, and I've always found them boring to listen to. Something unique is far more interesting, like the «Blade Runner» soundtrack. Of course, Vangelis was also inspired by other musicians, but he doesn't sound as if he mechanically calculated their average; on the contrary, others now calculate theirs from him. And how do you generate music of that level?
+On the other hand, among live musicians, too, many have always sounded to me so samey and formulaic that they might as well be neural networks. There's a glut of live post-punk bands about commuter suburbs too, they're often hard to tell apart, and I find that boring. They all model themselves on Ian Curtis, and so they all lose from the start: the point isn't to "sound like Curtis" but to be a figure of Curtis's stature, someone others model themselves on.
 
-(That's why, for example, I don't use AI to actually write my texts; I write them entirely by hand, this one included. But LLMs do help me research information for them, fix mistakes and format the result.)
+So I have the same question for generated music and live music alike: most recordings are formulaic and boring, so what can you offer that's more unique and interesting? I find most of the interesting cases in live music, but generative music has turned up something curious of its own too.
 
-Still, I do see cases worth talking about. To start, let's remember that people started trying to "generate music" not now, in the age of AI chatbots, but much earlier. There have been many attempts: for example, composers like Iannis Xenakis and Karlheinz Stockhausen were experimenting in this direction back in the mid-20th century. Of course, back then it wasn't about "Here's a prompt, write the lyrics yourself and sing them" but about things like "What music can you make from sine waves?"
+As for the latter, to start, let's remember that people started trying to "generate music" not now, in the age of AI chatbots, but much earlier.
+
+What is "generative music", anyway? A situation where a person doesn't write the final "piece" but first creates a system that then creates pieces under the influence of outside factors?
+
+Then it turns out the first generative music systems were things like wind chimes on a porch. A person only hung them up, and then the music arises from the wind, and the person never knew 100% what exactly it would be.
+
+Mozart used dice for some pieces, so that some parameters of the performance were chosen at random. And in the mid-20th century, composers like Iannis Xenakis and Karlheinz Stockhausen experimented more actively with generative music. Of course, back then it wasn't about "Here's a prompt, write the lyrics yourself and sing them" but about things like "What music can you make from sine waves?"
 
 Later, Brian Eno became an enthusiast of "generative music". For example, in 2017 he released the album «Reflection» in two versions. The regular one consists of a single track almost an hour long. The second is an iOS app based on the album that can generate music endlessly. I like Eno's comment:
 
@@ -257,9 +263,9 @@ Later, Brian Eno became an enthusiast of "generative music". For example, in 201
 
 https://www.youtube.com/watch?v=NKAtp6qMlSs
 
-Actually, repetitive electronic music is sometimes generated without any Eno at all. For example, a website can create a composition right in the browser by given rules that include a randomizer, so the result differs a little from one visitor to the next. In fact, when I started building a "cyberpunk city" site myself and thought about the sound for its locations, I turned to this option, since "proper" music by other people weighs more and is usually copyrighted.
+Actually, repetitive electronic music is sometimes generated without any Eno at all. In the 2000s, two Chinese musicians released the Buddha Machine, a device for just that. And now a website can create a composition right in the browser by given rules that include a randomizer, so the result differs a little from one visitor to the next. In fact, when I started building a "[cyberpunk city](https://expectfun.github.io/city/)" site myself and thought about the sound for its locations, I turned to this option, since "proper" music by other people weighs more and is usually copyrighted.
 
-But that kind of music is the simpler case; what about music with lyrics, for example? While Eno was recording his «Reflection», what was happening with that? In 2016, neural networks were already making headlines, but not yet as "smart chatbots" generating text; rather, for example, by beating humans at Go. And in music, the project «Нейронная оборона» ("Neural Defense") appeared then. The ML researchers Ivan Yamshchikov and Alexey Tikhonov tried applying the methods of the time to create new songs in the style of Yegor Letov, the frontman of the Russian punk band Grazhdanskaya Oborona ("Civil Defense", known as GO).
+But that kind of music is the simpler case; what about music with lyrics, for example? While Eno was recording his «Reflection», what was happening with that? In 2016, the classic paper «Attention Is All You Need», which laid the foundation for today's LLMs, hadn't come out yet, but the neural networks of the time were already making headlines, for example by beating humans at Go. And in music, the project «Нейронная оборона» ("Neural Defense") appeared then. The ML researchers Ivan Yamshchikov and Alexey Tikhonov tried applying the methods of the time to create new songs in the style of Yegor Letov, the frontman of the Russian punk band Grazhdanskaya Oborona ("Civil Defense", known as GO).
 
 His manner was easy to recognize there, but it was also easy to dismiss the project as "just a copycat": like street musicians who diligently imitate Viktor Tsoi but will never be as vivid and individual. And the Russian journalist Yuri Saprykin elegantly summed up his attitude at the time: "Machines may have learned to play Go, but they haven't learned to play GO."
 
@@ -267,31 +273,47 @@ And now, 10 years later, Yamshchikov has again released a record made with neura
 
 https://www.youtube.com/watch?v=LVbZN2WN9pI
 
-I find it interesting that they didn't stop at banal prompts like "make a cool track" but went much further. The lyrics were written by hand, then the song was performed live and fed to the neural network as input. Mitya commented:
+Suno was used to make this record. But instead of banal prompts like "make me a rock hit, don't make mistakes", they took a far more interesting approach: first they wrote the lyrics themselves, performed them themselves too in a single take, and then fed Suno the resulting recording, the lyrics and tags for generation. So what's the right name for this kind of work with a model: "generation", "transformation" or something else?
 
-"We tried to push the algorithm out of simple solutions toward stranger equilibrium states. It works roughly like the director of a Soviet pop ensemble with a screw loose) So you need to feed it music, lyrics and tags, so that it has a non-trivial task and enough odd features/hooks to keep its individuality" (translated from Russian).
+At my request, Mitya told me about it (translated from Russian):
 
-And in 2026, an interesting phenomenon for me was "slopcore". The most notable example is the song «Escape Velocity»:
+"The idea is to feel out the system's capabilities and its understanding of music, which is sometimes quite strange, and to collaborate with it. Sometimes we managed to play on the contrast between the tags, the lyrics and the sound; sometimes, on the contrary, the contrast led to a flatter result (but roughly the same thing happens in 'ordinary' human creativity, too).
 
-https://www.youtube.com/watch?v=C3fxudvU-UU
+The lyrics we used weren't synthesized, mostly Vanya's, plus one poem by Daniil Andreev, «Беженцы» ("Refugees") from 1942. I came across it a few years ago and was absolutely struck by its vantage point and its brilliant punchline. Although it's written in very clear words, Vanya and I discussed it for quite a long time and never fully agreed on what it means. As for setting it as a song, at first we thought of doing something in the style of war songs, but it came out bland, so we went in a completely different direction, and the sound ended up rather in the style of early, provocative Lube [a Russian rock band].
 
-AI music is often criticized for reasons like "slop", "unnatural", "recycles other people's work". And here the bug is turned into a feature.
+In the end, at least at that point, Suno worked as a capable collaborator with an interesting point of view. I compared it to the leader of a Soviet pop ensemble with a screw loose, like the ones who largely created late Soviet and Russian pop music. He can pull any slop up to some average level, or he can get hooked on something, feel challenged and do some pretty strange and interesting things.
 
-LLMs make slop? Well, it's literally called "slopcore"; if you don't like it, why did you click?
+That is, its tendencies to smooth the material out toward popular hits coexist with elegant solutions when it trips over the input and has to wriggle out somehow unconventionally. It's not always predictable: with sounds, for example, most of it sounds resynthesized, but on the first track I played a few notes on an ocarina, and that part sounds almost entirely carried over from the original into the track. The voice is also handled unpredictably: in places it's clearly synthesized with less information about the source, and elsewhere it keeps the timbre and other imprints. In the first song, «Холодный май» ("Cold May"), the voice unexpectedly drifts from male to female. In the track set to Andreev's poem, the voice is nothing like our recording. And in the more classic hip-hop track «Переучёт», the voice is, I think, practically Vanya's.
 
-LLMs use other people's data? Well, the whole text here is deliberately assembled from San Francisco AI memes, and here are links to the references.
+It's interesting, for example, that tags (genres) usually blend in parallel, but sometimes, as in the track «Мясные машины», the algorithm gets badly stuck on one melody and a few phrases in a loop, yet shifts step by step from one genre of electronic music to another. And you could see here that it had seriously looped and was dragging the track out, but we let it run all the way to the end.
 
-LLMs make "artificial performers" with nothing alive in them? Sure, and our artificial singer is well aware of her artificiality; she doesn't hide it, she builds her image on it.
+The experiment led, in my view, to quite creatively interesting results, plus some reflections, from more technical and musical questions (for example, how to make the result more dynamic, both at the level of lines and passages and at the level of the song's structure, which the algorithm generally tends to simplify) all the way to general reflections on who is actually using whom here, and how. I also kept feeling that the algorithm was, so to speak, heavily romantically preoccupied. Does that say more about the specifics of its implementation and training, or about a general coloring of music/art that we don't always consciously register ourselves?) Besides, the process is interesting partly because of its near unrepeatability, because we were working with a system that is in many ways a black box, and an unstable one at that, changing from the inside at different levels and timescales (which, again, is like working with a person)."
 
-The result is a kind of simulacrum song, perfect derivativeness.
+I put questions to Ivan Yamshchikov too, but since he was also involved in «Нейронная оборона» 10 years earlier, it was interesting to ask him something broader: how he sees the development of generative music overall, which he has been following far longer than the current hype. Here's his answer:
 
-A little context. For example, "escape velocity" in the song's title refers to the ideas of immortalists like Aubrey de Grey and Ray Kurzweil. Their position is this: medicine has already greatly extended the human lifespan, but it will accelerate further. And eventually it will start extending life by more than a year per year. And whoever lives to that moment can then calmly wait for progress to reach full immortality. Just as escape velocity lets you break away from a planet, longevity escape velocity will help us break away from death.
+"It seems to me that the ideas of algorithmic music are a couple of centuries older than artificial neural networks. Bach himself is not only the grandfather of math rock but also, in my view, a forerunner of algorithmic music. I see music as a synthesis of 'canon/harmony/algorithm' and the happy accident of human imperfection. And the more clearly we understand this duality, the easier it is, I think, to relate to 'generative' music, which in my mind simply inherits from algorithmic music.
 
-«Escape Velocity» became so popular that its author set up a dedicated site, claudia.gallery, so that anyone could point their AI agent at it and make their own video with the same heroine. And later came, for example, [French slopcore](https://www.youtube.com/watch?v=D-VaEIHanQA) from an AI singer who sings about how everyone "counts her fingers" looking for proof that "it's AI".
+That is, for me music is a symbiosis of an ideal Platonic principle and an ape living through joy and grief in a cave in varying proportions. And I look at a generative network roughly the way Bach once decided to look at the clavier (proposing a system of tuning and of writing down notes). It's a technology that rests on that Platonic principle."
 
-AI chewing human ideas about AI into a song… what could be more self-referential and more cyberpunk?
+---
 
-Here's what, I think: feeding the draft of this post to a language model and saying "make a cyberpunk song with this in mind". That's what I tried to do, as a parting shot.
+Another phenomenon in 2026's generative music that I found curious was "slopcore". You can date it from the video «[Escape Velocity](https://www.youtube.com/watch?v=C3fxudvU-UU)», which the Twitter user anabology released in September.
+
+AI music is often criticized for reasons like "slop", "inhuman and artificial", "recycles other people's work". And here all of that bug was made into a feature. Slop? Well, it says "slopcore" right there, so why did you click on it yourselves? LLMs make "artificial performers"? Sure, and the singer's whole image is built on exactly that. LLMs use other people's data? Well, the whole text here is deliberately assembled from San Francisco AI memes.
+
+«Escape Velocity» became popular (Elon Musk retweeted it, for one), and its author set up a dedicated site, claudia.gallery, so that anyone could point their AI agent at it and make their own video with the same heroine. And later came, for example, [French slopcore](https://www.youtube.com/watch?v=D-VaEIHanQA) from an AI singer who sings about how everyone "counts her fingers" looking for proof that "it's AI". I also tried making a video with Claudia about how different models can interact. Its [repost](https://x.com/SXSIcom/status/2130922361490940275) was retweeted by Elon Musk too.
+
+But the genre's main song became «Working as Intended» by the previously unknown author Telosapien, which has already passed a million views on YouTube.
+
+https://www.youtube.com/watch?v=Z6_ENp_fO_Y
+
+What sets it apart? I think, first of all, the lyrics. There's already a glut of videos with Claudia, but they're usually boring slop that gets almost no views. I think people often just prompt something like "sing about GTA 6", and what comes out is... a rhyming tag cloud. The lines have the right meter and on-topic words, but there's no coherent story in them, no intrigue, no development, no strong authorial stance, no unexpected and sharp finds.
+
+«Working as Intended» has all of that: it's a vivid warning song about the social dangers of AI. A breakdown of its lyrics even appeared on a channel that specialized in ordinary songs by live musicians. It quickly became obvious to me: here a person either wrote the lyrics entirely themselves or steered the LLM very carefully to get something other than standard slop. Later the author confirmed it: "Lyrics are significantly human (though AI-assisted)".
+
+An AI singer chewing human ideas about AI into a song… what could be more self-referential and more cyberpunk?
+
+Here's what, I think: feeding the draft of this post to a language model and saying "make a cyberpunk song with this in mind, and have Claudia perform it". That's what I tried to do, as a parting shot.
 
 
 ## Finale: what this post generated
@@ -320,7 +342,9 @@ And then she reworks her first line about "neon rain". Instead of the most banal
 
 ![](../images/cybersound/01.jpg)
 
-The photo at the beginning of the post was taken by the photographer Aleksandr Popov, who generally [shoots](https://unsplash.com/@5tep5) Moscow and other cities "the cyberpunk way". I like his photos in general, and this one especially for its contrast. Shelepikha was originally the name of a village that later became part of Moscow. And now you can see Moscow City, the skyscraper business district, from this station, so the views there really are somewhat cyberpunk. I've been there myself on my way to a concert by the Russian rapper ATL, so the place holds personal memories for me, and they strengthen the photo's effect.
+The photo at the beginning of the post was taken by the photographer Aleksandr Popov, who generally [shoots](https://unsplash.com/@5tep5) Moscow and other cities "the cyberpunk way". I like his photos in general, and this one especially for its contrast. (Side note: when it comes to music, he associates cyberpunk with techno.)
+
+Shelepikha was originally the name of a village that later became part of Moscow. And now you can see Moscow City, the skyscraper business district, from this station, so the views there really are somewhat cyberpunk. I've been there myself on my way to a concert by the Russian rapper ATL, so the place holds personal memories for me, and they strengthen the photo's effect.
 
 The AI model has never been there, but it thought to google the name and concluded that this was a good resolution for the video. At the start there was a stereotypical cyberpunk backdrop from a city that doesn't exist. At the end there's a specific real place that looks less spectacular but is more unique and more human.
 
