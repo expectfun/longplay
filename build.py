@@ -29,7 +29,7 @@ UI = {
         'fragment_over': 'Это был фрагмент. Песня целиком и другие треки\u00a0— в посте.', 'close': 'Закрыть', 'min': 'мин', 'sound': 'Звук', 'stop': 'Остановить и поднять иглу',
         'note': 'Выберите название или опустите иглу на пластинку, чтобы послушать превью трека. '
                 'Ширина дорожки зависит от времени чтения поста.',
-        'toc': 'Содержание', 'h_link': 'Ссылка на этот раздел',
+        'toc': 'Содержание', 'intro': 'Вступление', 'h_link': 'Ссылка на этот раздел',
         'knob': {'auto': 'авто', 'light': 'светлая', 'dark': 'тёмная', 'autoLong': 'авто, как в системе',
                  'aria': 'Тема: {mode}. Нажмите, чтобы переключить.'},
         # cyber posts: the knob's fourth position, and the pills after the intro
@@ -55,7 +55,7 @@ UI = {
         'fragment_over': 'That was a fragment. The full song and more tracks are in the post.', 'close': 'Close', 'min': 'min', 'sound': 'Sound', 'stop': 'Stop and lift the needle',
         'note': "Pick a title or place the needle on the record to preview a track. "
                 "Band width follows each post's reading time.",
-        'toc': 'Contents', 'h_link': 'Link to this section',
+        'toc': 'Contents', 'intro': 'Intro', 'h_link': 'Link to this section',
         'knob': {'auto': 'auto', 'light': 'light', 'dark': 'dark', 'autoLong': 'auto, follows the system',
                  'aria': 'Theme: {mode}. Click to change.'},
         'cyber': {'knob': 'cyber',
@@ -259,25 +259,17 @@ def cyber_parts(meta, lang):
 
 
 def contents(meta, body_html, lang):
-    """toc: in the front matter, short names for the post's sections (## headings) in order, separated by |;
-    a leading number is set apart ("1 Soundtracks | … | Finale"). One name more than there are sections is the
-    intro, first, back to the top of the page. The list goes where the post has a {{toc}} line, and with it each
+    """toc: true in the front matter: where the post has a {{toc}} line, a Contents section listing the intro
+    (back to the top of the page) and the post's sections (## headings) by their full titles; with it each
     section heading gets a # to link to it."""
-    if 'toc' not in meta:
+    if meta.get('toc') != 'true':
         return body_html.replace('<p>{{toc}}</p>', '')
     ui = UI[lang]
-    heads = re.findall(r'<h2 id="([^"]+)">', body_html)
-    labels = [l.strip() for l in meta['toc'].split('|')]
-    assert len(labels) in (len(heads), len(heads) + 1), \
-        f'{meta["slug"]}: {len(labels)} toc names for {len(heads)} sections'
-    if len(labels) > len(heads):
-        heads = ['top'] + heads
-    items = []
-    for hid, label in zip(heads, labels):
-        num, name = re.match(r'(\d+\s+)?(.*)', label).groups()
-        items.append(f'<li><a href="#{hid}"><span class="n">{(num or "").strip()}</span>{html.escape(name)}</a></li>')
-    toc = (f'<nav class="toc" aria-label="{ui["toc"]}"><p>{ui["toc"]}</p>\n'
-           f'<ol>{"".join(items)}</ol></nav>')
+    heads = [('top', html.escape(ui['intro']))] + \
+            [(hid, re.sub(r'<[^>]+>', '', title).strip())
+             for hid, title in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body_html, re.S)]
+    items = ''.join(f'<li><a href="#{hid}">{title}</a></li>' for hid, title in heads)
+    toc = f'<nav class="toc" aria-label="{ui["toc"]}"><h2>{ui["toc"]}</h2>\n<ol>{items}</ol></nav>'
     body_html = re.sub(r'<h2 id="([^"]+)">(.*?)</h2>',
                        lambda m: f'<h2 id="{m.group(1)}">{m.group(2)}'
                                  f'<a class="h-link" href="#{m.group(1)}" aria-label="{ui["h_link"]}">#</a></h2>',

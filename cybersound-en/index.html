@@ -123,15 +123,11 @@
     background: radial-gradient(circle, var(--bg) 0 3px, var(--ink) 3.5px 6px, var(--line) 6.5px);
     opacity: .5;
   }
-  /* contents (toc: in the front matter): a quiet list of the sections after the intro, like the back of a sleeve */
-  nav.toc { margin: 2.2em 0 0; font: 15px/1.45 system-ui, -apple-system, sans-serif; }
-  nav.toc p { margin: 0 0 .7em; color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
-  nav.toc ol { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 2em; }
-  nav.toc li { margin: 0 0 .35em; break-inside: avoid; }
-  nav.toc a { display: flex; width: fit-content; color: var(--muted); text-decoration: none; transition: color .15s; }
+  /* contents (toc: true in the front matter): a section of its own, listing the others by their full titles */
+  nav.toc ol { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  nav.toc li { margin: 0 0 .45em; }
+  nav.toc a { color: var(--muted); text-decoration: none; transition: color .15s; }
   nav.toc a:hover, nav.toc a:focus-visible { color: var(--ink); }
-  nav.toc .n { flex: none; width: 1.4em; color: var(--accent); font-variant-numeric: tabular-nums; }
-  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
   /* with contents, each section heading has a # in the margin to link to it, shown on hover */
   article h2 { position: relative; scroll-margin-top: 1em; }
   .h-link {
@@ -285,8 +281,6 @@
   :root[data-cyber] article h2 { font-size: 1.25em; }
   :root[data-cyber] article h3 { font-size: 1.05em; }
   :root[data-cyber] article h2::before { content: "// "; color: var(--accent); text-shadow: 0 0 12px rgba(255, 46, 136, .6); }
-  :root[data-cyber] nav.toc { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-size: 13px; }
-  :root[data-cyber] nav.toc p { color: var(--neon); letter-spacing: .2em; }
   :root[data-cyber] article a { text-decoration-color: var(--neon); }
   :root[data-cyber] article a:hover { color: var(--neon); }
   :root[data-cyber] article blockquote {
@@ -597,8 +591,8 @@
   <p class="pills-stay">Or take neither: keep scrolling and you stay right here.</p>
 </div>
 
-<nav class="toc" aria-label="Contents"><p>Contents</p>
-<ol><li><a href="#top"><span class="n"></span>Intro</a></li><li><a href="#answer-1-soundtracks"><span class="n">1</span>Soundtracks</a></li><li><a href="#answer-2-early-electronic-music-up-to-the-late-1970s"><span class="n">2</span>Early electronic music</a></li><li><a href="#answer-3-hard-electronic-music-from-the-1980s"><span class="n">3</span>Hard electronic music</a></li><li><a href="#answer-4-a-concept-rock-album-billy-idol-cyberpunk-1993"><span class="n">4</span>Billy Idol, «Cyberpunk»</a></li><li><a href="#answer-5-a-concept-electronic-album-the-future-sound-of-london-dead-cities-1996"><span class="n">5</span>FSOL, «Dead Cities»</a></li><li><a href="#answer-6-a-concept-hip-hop-album-deltron-3030-deltron-3030-2000"><span class="n">6</span>Deltron 3030</a></li><li><a href="#answer-7-darksynth-and-the-like-from-the-2000s"><span class="n">7</span>Darksynth</a></li><li><a href="#answer-8-generative-music"><span class="n">8</span>Generative music</a></li><li><a href="#finale-what-this-post-generated"><span class="n"></span>Finale</a></li></ol></nav>
+<nav class="toc" aria-label="Contents"><h2>Contents</h2>
+<ol><li><a href="#top">Intro</a></li><li><a href="#answer-1-soundtracks">Answer 1: Soundtracks</a></li><li><a href="#answer-2-early-electronic-music-up-to-the-late-1970s">Answer 2: "Early" electronic music (up to the late 1970s)</a></li><li><a href="#answer-3-hard-electronic-music-from-the-1980s">Answer 3: Hard electronic music (from the 1980s)</a></li><li><a href="#answer-4-a-concept-rock-album-billy-idol-cyberpunk-1993">Answer 4, a concept rock album: Billy Idol, «Cyberpunk» (1993)</a></li><li><a href="#answer-5-a-concept-electronic-album-the-future-sound-of-london-dead-cities-1996">Answer 5, a concept electronic album: The Future Sound of London, «Dead Cities» (1996)</a></li><li><a href="#answer-6-a-concept-hip-hop-album-deltron-3030-deltron-3030-2000">Answer 6, a concept hip-hop album: Deltron 3030, «Deltron 3030» (2000)</a></li><li><a href="#answer-7-darksynth-and-the-like-from-the-2000s">Answer 7: Darksynth and the like (from the 2000s)</a></li><li><a href="#answer-8-generative-music">Answer 8: Generative music</a></li><li><a href="#finale-what-this-post-generated">Finale: what this post generated</a></li></ol></nav>
 <hr />
 <h2 id="answer-1-soundtracks">Answer 1: Soundtracks<a class="h-link" href="#answer-1-soundtracks" aria-label="Link to this section">#</a></h2>
 <p>Since cyberpunk is best known from films, their music is the obvious candidate. What comes to mind first is the music the film composer Vangelis wrote for «Blade Runner» (1982). It's considered an acknowledged masterpiece, it has its own recognizable style, and I simply love it myself.</p>

@@ -123,15 +123,11 @@
     background: radial-gradient(circle, var(--bg) 0 3px, var(--ink) 3.5px 6px, var(--line) 6.5px);
     opacity: .5;
   }
-  /* contents (toc: in the front matter): a quiet list of the sections after the intro, like the back of a sleeve */
-  nav.toc { margin: 2.2em 0 0; font: 15px/1.45 system-ui, -apple-system, sans-serif; }
-  nav.toc p { margin: 0 0 .7em; color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
-  nav.toc ol { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 2em; }
-  nav.toc li { margin: 0 0 .35em; break-inside: avoid; }
-  nav.toc a { display: flex; width: fit-content; color: var(--muted); text-decoration: none; transition: color .15s; }
+  /* contents (toc: true in the front matter): a section of its own, listing the others by their full titles */
+  nav.toc ol { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  nav.toc li { margin: 0 0 .45em; }
+  nav.toc a { color: var(--muted); text-decoration: none; transition: color .15s; }
   nav.toc a:hover, nav.toc a:focus-visible { color: var(--ink); }
-  nav.toc .n { flex: none; width: 1.4em; color: var(--accent); font-variant-numeric: tabular-nums; }
-  @media (max-width: 600px) { nav.toc ol { columns: 1; } }
   /* with contents, each section heading has a # in the margin to link to it, shown on hover */
   article h2 { position: relative; scroll-margin-top: 1em; }
   .h-link {
