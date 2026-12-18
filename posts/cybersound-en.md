@@ -256,11 +256,15 @@ So I have one question for live music and generated music alike: what is there t
 
 It's worth starting with the fact that people tried to "generate music" long before LLMs. And by the way, what is "generative music", anyway? When people don't compose the piece itself but create a system for pieces?
 
+![](../images/cybersound/chimes.jpg)
+
 Strictly speaking, then, wind chimes hung on a porch are such a system too. The music arises from the wind, and the person doesn't know in advance exactly what it will turn out to be. Mozart is credited with a «Musical Dice Game», where ready-made elements are combined by random choice. And in the mid-20th century, the composer Iannis Xenakis, developing such ideas, introduced the concept of "stochastic music", which brings to mind that LLMs are now sometimes called "stochastic parrots" (though of course, back then it wasn't yet about "composing from a prompt" at all).
 
 Later, Brian Eno became an enthusiast of "generative music". For example, in 2017 he released the album «Reflection» in two versions. The regular one consists of a single [track](https://www.youtube.com/watch?v=NKAtp6qMlSs) almost an hour long. The second is an iOS app based on the album that can generate music endlessly. Eno's comment is interesting:
 
 *"My original intention with ambient music was to make endless music, music that would be there as long as you wanted it to be. I wanted also that this music would unfold differently all the time — 'like sitting by a river': it's always the same river, but it's always changing. But recordings — whether vinyl, cassette or CD — are limited in length, and replay identically each time you listen to them. So in the past I was limited (…) But the Reflection app is free of these limitations: it creates an endless and endlessly changing version of the piece of music."*
+
+![](../images/cybersound/eno.jpg)
 
 I like this idea, but ambient is the simpler case: there are no lyrics, for one. And what was happening at the time of «Reflection» with generating the kind of music we're more used to? In 2016, the classic paper «Attention Is All You Need», which laid the foundation for today's LLMs, hadn't come out yet, but the neural networks of the time were already making headlines, for example by beating humans at Go. And the music project «Нейронная оборона» ("Neural Defense") appeared. The ML researchers Ivan Yamshchikov and Alexey Tikhonov tried applying the methods of the time to create songs in the style of Yegor Letov, the frontman of the Russian punk band Grazhdanskaya Oborona ("Civil Defense", known as GO).
 
