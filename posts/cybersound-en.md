@@ -21,6 +21,8 @@ This genre has been analyzed many times (I've [done it](../cyberpunk2020-en/) my
 
 But what does it sound like? What can be called "cyberpunk music"? I think it's an interesting question with no single "right answer". So I picked eight different answers and described them all.
 
+---
+
 * If the animations get in the way of reading, you can take the blue pill and go back to the site's everyday look; there's even a light theme there.
 * If, on the contrary, you want to be as immersed in the atmosphere as possible, you can open the post on a computer in full screen and take the red one.
 * And if everything's fine as it is, you can just ignore the pills and keep reading.
@@ -120,11 +122,11 @@ In the 90s, people like KMFDM continued a similar line, and new "hard electronic
 ---
 
 ## Answer 4, a concept rock album: Billy Idol, «Cyberpunk» (1993) {#option-4}
-Billy Idol started out in the 1970s as a British punk (without any "cyber-"). In the 1980s he moved to the US and made a splash with pop-rock hits like «Rebel Yell». The underground criticized him: "He's a cardboard pseudo-punk for MTV, the only real thing about him is the hairdo." And in the 1990s he made another unexpected move and released a concept album called «Cyberpunk».
+Billy Idol started out in the 1970s as a British punk (without any "cyber-"). In the 1980s he moved to the US and became famous with pop-rock hits like «Rebel Yell», but the underground criticized him as a cardboard pseudo-punk whose only real thing was the hairdo.
+
+And in the 1990s he made another unexpected move, releasing a concept album called «Cyberpunk». Critics panned the record and fans didn't appreciate it; it scared off his old audience and didn't really find a new one. But although it's still customary to mention it as tasteless, I like it unironically.
 
 ![](../images/cybersound/idol.jpg)
-
-Critics panned the record and fans didn't appreciate it; it scared off his old audience and didn't really find a new one. But although it's still customary to mention it as tasteless, I like it unironically.
 
 The negativity toward it is no surprise. To exaggerate: imagine the Russian pop-rock band Zveri suddenly recording a gothic rock album. Their core audience would ask "what is this and why", and goths would say "our culture is not your costume, chase these pop posers out with rags".
 
@@ -132,13 +134,13 @@ Same here: a fairly poppy punk suddenly recorded an album with words like "neuro
 
 https://www.youtube.com/watch?v=lx2fZU5USus
 
-So why do I like it? First, I see a sincere and deep interest in the subject in Idol. He didn't just think "I'll ride someone else's trend for an album"; he really got hooked on cyberpunk, read all the major books, and used the internet and e-mail to promote the album: back then, no mainstream star did that.
+So why do I like it? First, I see a sincere interest in the subject in Idol. He didn't just think "I'll ride a trendy topic for this album, and some other one for the next"; he really got hooked on cyberpunk, dug into it, and used the internet and e-mail to promote the album (back then, no mainstream star did that).
 
-And second… What I like is precisely that he approached the subject like a punk: "And who's going to stop me?" It's an album that ignores hierarchies and decency: I do what I want.
+And second… I like that he approached the subject precisely like a punk: "And who's going to stop me?" To me it's an album that ignores hierarchies and decency: I do what I want.
 
 When Patti Smith opened her debut album in 1975 with the line "Jesus died for somebody's sins, but not mine", it was a deliberate provocation. She knew she was challenging authorities. That's what she wanted.
 
-By the time Billy Idol released «Cyberpunk», Patti Smith herself had become an authority, and using such a line could feel like sacrilege, this time toward her: who are you to grab a cult statement with your dirty paws without asking? And Idol just took that line… and the equally iconic Velvet Underground song «Heroin»… AND SMASHED ONE INTO THE OTHER.
+By the time Billy Idol released «Cyberpunk», Patti Smith herself was an authority, and I think using the line could feel like sacrilege, this time toward her: who are you to grab a cult statement with your dirty paws? And Idol just took that line… and the equally iconic Velvet Underground song «Heroin»… AND SMASHED ONE INTO THE OTHER.
 
 https://www.youtube.com/watch?v=dxPnsdMfG_0
 
@@ -153,34 +155,36 @@ Like cyberpunk.
 
 https://www.youtube.com/watch?v=1lTseaEvDSQ
 
-The Future Sound of London started their career with straightforward club music, but then they got bored within genre boundaries and took up electronic music that's hard to describe in those terms.
+The Future Sound of London started their career with straightforward club music. But then they got bored within genre boundaries and took up electronic music that's hard to describe in those terms.
 
-And besides the album's tracks not really lending themselves to genre labels, they also differ a lot from each other. On RateYourMusic it's tagged "big beat", "dark ambient", "downtempo" and "post-industrial" all at once. How many other records bring those together?
+It can be described not by genre but by atmosphere and associations instead. The RateYourMusic page for this album has this set of "descriptors": "*futuristic, urban, ominous, dark, nocturnal, apocalyptic, science fiction, eclectic, mechanical, surreal, sampling, cold, dense, aquatic, psychedelic, instrumental, atmospheric, dystopian, hypnotic, mysterious, rhythmic, lonely, cyberpunk, melancholic, ethereal, anxious, progressive, suspenseful, ritualistic, lush, hazy, occult, sombre, tribal, desolate*".
+
+I think if you took the main cyberpunk films and described them with adjectives, you'd get roughly the same. So it turns out nobody knows exactly "what cyberpunk music is", but this clearly is it.
+
+![](../images/cybersound/fsol.jpg)
+
+And besides the album's tracks not really lending themselves to genre labels, they also differ a lot from each other. That's why on RateYourMusic it's tagged "big beat", "dark ambient", "downtempo" and "post-industrial" all at once. How many other records bring those together?
+
+But for all these contrasts, I feel it's not a hodgepodge of mutually exclusive things but a single, coherent statement. As if we're shown, in turn, different facets of one and the same city, which can live very differently in different districts and at different times of day. The result is an album that's unlikely to sound good at a party or in a car, because the clash between tracks would get in the way. But it's fascinating to listen to attentively and in full, looking out of a window at night (especially if a high-rise is shimmering with colored lights outside).
 
 Even the singles from «Dead Cities» are opposites. The first is the aggressive «[We Have Explosive](https://www.youtube.com/watch?v=Pgi4DzsDH94)», which seems to want to take sandpaper to your ears on purpose. The other, on the contrary, is the ambient «My Kingdom», which brings together samples from «Blade Runner», «Once Upon a Time in America» and the psychedelic band Ozric Tentacles.
 
 https://www.youtube.com/watch?v=8z0xT8GvK3g
 
-But for all these contrasts, I feel it's not a mixtape hodgepodge but a single, coherent statement. As if we're shown, in turn, different facets of one and the same city, which can live very differently in different districts and at different times of day. The result is an album that's unlikely to sound good at a party or in a car, because the clash between tracks would get in the way. But it's fascinating to listen to attentively and in full, looking out of a window at night (especially if a high-rise is shimmering with colored lights outside).
+Two years earlier FSOL released the album «Lifeforms», which to me sounds exactly like "lifeforms". As if the electronic music were assembled not "from beats and samples" but "from tentacles, twigs and pseudopods". I don't know how that's possible, but they pulled it off.
 
-FSOL's music is easier to describe not by genre but by atmosphere and associations. The same RateYourMusic page also has the album's "descriptors", which contradict each other far less than the genre tags: "*futuristic, urban, ominous, dark, nocturnal, apocalyptic, science fiction, eclectic, mechanical, surreal, sampling, cold, dense, aquatic, psychedelic, instrumental, atmospheric, dystopian, hypnotic, mysterious, rhythmic, lonely, cyberpunk, melancholic, ethereal, anxious, progressive, suspenseful, ritualistic, lush, hazy, occult, sombre, tribal, desolate*".
+And «Dead Cities» is to me something like the dark twin brother of «Lifeforms». That one is about the living and the natural; this one is about the half-dead and the half-artificial.
 
-This set of words fits cyberpunk perfectly, doesn't it? If you took the genre's main films and wrote down adjectives describing them, you'd get a similar list. So it turns out nobody knows "what cyberpunk music is", but this clearly is it.
+The title track opens with the line "I've killed a man, a man who looked like me". It's a sample from the film «Deep Cover» (1992). I haven't seen it, but apparently it's Laurence Fishburne who says it. It was three years before «The Matrix» came out and Fishburne entered the cyberpunk canon as Morpheus. In a sense, The Future Sound of London really did turn out to be "the sound of the future", anticipating it.
 
-![](../images/cybersound/fsol.jpg)
+At the same time, they're flesh of the flesh of all 1990s British electronic music, which experimented in every way imaginable. FSOL's track «We Have Explosive», say, brings to mind Aphex Twin's «Ventolin», released a year earlier and deliberately as uncomfortable as possible. But is Aphex cyberpunk or not? Probably depends which Aphex: like FSOL, he made very different records.
 
-Two years earlier they released the album «Lifeforms», which to me sounds exactly like "lifeforms". As if the electronic music were assembled not "from beats and synths" but "from tentacles, twigs and pseudopods". I don't know how that's possible, but they pulled it off.
-
-And «Dead Cities» is to me something like the dark twin brother of «Lifeforms». That one is about the living and the natural; this one is about the half-dead and the artificial.
-
-The title track opens with the line "I've killed a man, a man who looked like me", a sample from the film «Deep Cover» (1992). I haven't seen it, but apparently it's Laurence Fishburne who says it. It was three years before «The Matrix» came out and Fishburne entered the cyberpunk canon as Morpheus. In a sense, The Future Sound of London really did turn out to be "the sound of the future", anticipating it.
-
-At the same time, they're flesh of the flesh of all 1990s British electronic music, which experimented in every way imaginable. FSOL's track «We Have Explosive», say, brings to mind Aphex Twin's «Ventolin», released a year earlier and deliberately as uncomfortable as possible. And if you think of the other "electronic Brits" of the 90s, from the hooligans The Prodigy to the brainiacs Autechre, does the word "cyberpunk" apply to them? Less than to FSOL, but probably to some extent, yes. And if you also think of later Brits like Burial, with his vibe of "loneliness in the night city"...
+And if you think of the other "electronic Brits" of the 90s, from the hooligans The Prodigy to the brainiacs Autechre, does the word "cyberpunk" apply to them? Less than to FSOL, but probably to some extent, yes. And if you also think of later Brits like Burial, with his vibe of "loneliness in the night city"...
 
 ---
 
 ## Answer 6, a concept hip-hop album: Deltron 3030, «Deltron 3030» (2000) {#option-6}
-Deltron 3030 is something like "Gorillaz before Gorillaz". It has three members, and one of them raps (Del the Funky Homosapien). When they got together to record the album, they brought in Damon Albarn for one song. And when, a bit later, Albarn started the "gorillas" himself, he brought in all three to record the debut album, and in places it came out similar to that very joint song of theirs, «Time Keeps On Slipping».
+Deltron 3030 is something like "Gorillaz before Gorillaz". It has three members, and one of them raps (Del the Funky Homosapien). When they got together to record the album, they brought in Damon Albarn for one song. And when, a bit later, Albarn started the "gorillas" himself, he brought in all three to record the debut album, and in places it came out similar to that very [joint song](https://www.youtube.com/watch?v=pxd_eDTbBMQ) of theirs.
 
 ![](../images/cybersound/deltron.jpg)
 
@@ -194,9 +198,9 @@ https://www.youtube.com/watch?v=s7FxVSDLonY
 
 In the end, the only visual is the cover with the [Perisphere](https://en.wikipedia.org/wiki/Trylon_and_Perisphere) from the 1939 World's Fair. But some fan, making a homemade [karaoke version](https://www.youtube.com/watch?v=VMjnamS8sE4) of the song «Virus», used footage from films like «The Matrix» and «I, Robot» in it, so you can tell what context this music lives in.
 
-And in 2025 came cyberpunk hip-hop from a very different trio of the "one raps, two handle the music" kind. The band clipping. had recorded songs about all sorts of grim stuff before, but this time decided to focus on the technological kind. The result is the album «Dead Channel Sky», whose title refers to the opening line of «Neuromancer» ("The sky above the port was the color of television, tuned to a dead channel").
+And in 2025 came an album of cyberpunk hip-hop, also recorded by a trio of the "one raps, two handle the music" kind, but a very different one. The band clipping. had recorded songs about all sorts of grim stuff before, but this time decided to focus on the technological kind. The result is the album «Dead Channel Sky», whose title refers to the opening line of «Neuromancer» ("The sky above the port was the color of television, tuned to a dead channel").
 
-It's something powerful but idiosyncratic: like music for a party in post-apocalyptic catacombs, where they'll burn electricity on DIY gear until the power gets cut. Modem dial-up sounds, grinding and glitches, an energetic beat, and on top of it all the fast rapping of Daveed Diggs. I first knew him from «Hamilton», where, as Lafayette and Jefferson, he performed the musical's fastest lines, but here his role is completely different.
+It's something powerful but idiosyncratic: like music for a party in post-apocalyptic catacombs with DIY gear, where they'll burn electricity until the power gets cut. Modem dial-up sounds, grinding and glitches, an energetic beat, and on top of it all the fast rapping of Daveed Diggs. I first knew him from «Hamilton», where, as Lafayette and Jefferson, he performed the musical's fastest lines, but here his role is completely different.
 
 https://www.youtube.com/watch?v=fwI1FqU_qk0
 
@@ -209,17 +213,17 @@ Most of the albums and films mentioned above appeared in the 20th century. By it
 
 Few new big works appeared, and the old ones began to look nostalgically dated. In the 80s people could imagine the 21st century as drenched in neon, but when that century arrived, neon came to be associated with the 80s instead. At first the genre was "about the future", and then it became "about the future as it was imagined in the past".
 
-And in some ways it was imagined correctly: computer technology and megacorporations really are playing an ever larger role, and far from always a positive one. But it happened without hordes of flashy replicants and implants. It all turned out more mundane: here's your cloud storage subscription, now pay rent for your virtual corner, and we'll be able to look at your data there. Here's your banking app, now your money is records in someone's database, and it's easy to cut off your access to it. And if you want a "neon aesthetic"... well, look at the shawarma signs reflected in the puddles at night. Only neon itself is out of fashion now; everyone has switched to LED.
+And in some ways it was imagined correctly: technology and corporations really are playing an ever larger role, and far from always a positive one. But it happened without hordes of flashy replicants and implants. It all turned out more mundane: here's your cloud storage subscription, now pay rent for a virtual corner where your data is in someone else's hands. Here's your banking app, now your money is records in someone's database, and access is easy to cut off. And if you want a "neon aesthetic"... well, look at the shawarma signs reflected in the puddles at night. Only neon itself is out of fashion now; everyone has switched to LED.
 
 ![](../images/cybersound/street.jpg)
 
-In this respect, the most accurate cyberpunk film looks like the one with a minimum of special effects: the long-forgotten «The Net» with Sandra Bullock. It had no flying cars or neon skyscrapers in the frame, but the heroine's life depended heavily on what was written about her in other people's computers.
+In this respect, the most accurate cyberpunk film looks like the one with a minimum of special effects: the forgotten «The Net» with Sandra Bullock. It had no flying cars, but the heroine's life depended heavily on what was written about her in other people's computers.
 
-In the 21st century, this "more realistic" line was continued by the series «Mr. Robot». It's also about "capitalism and hackers", but instead of a future with androids, it's the world of the "almost present". And if before it things "about hackers" were made [in the spirit](https://www.youtube.com/watch?v=Eme5A7qZ37k) of "hacking the Pentagon in a minute during a blowjob", here they set out to "show infosec realistically". They found experienced consultants and listened to them. As a result, the series won fans among real security professionals, who carefully examined everything that got into the frame and were pleased with what they saw.
+In the 21st century, the "more realistic" line was taken up by the series «Mr. Robot». It's also about "capitalism and hackers", but instead of a future with androids, it's the world of the "almost present". And if before it things "about hackers" were made [in the spirit](https://www.youtube.com/watch?v=Eme5A7qZ37k) of "hacking the Pentagon in a minute during a blowjob", here they set out to "show infosec realistically". And in the end, the series won fans among actual security professionals.
 
-Against this background, neon, synthesizers and words like "cyberspace" took on a retro tinge. Often ironic and exaggerated, as in the parody retro film «[Kung Fury](https://www.youtube.com/watch?v=bS5P_LAqiVg)», where a character named Hackerman HACKS TIME. The authors seem to wink: obviously, nowadays such "hacking" can't be taken seriously; it stayed in history next to the keytar and the mullet. But we all grew up on this silly stuff, we love it in our own way, and now we want to post-ironically turn every knob all the way up.
+Against this background, neon, synthesizers and words like "cyberspace" took on a retro tinge. Often ironic and exaggerated, as in the parody retro film «[Kung Fury](https://www.youtube.com/watch?v=bS5P_LAqiVg)», where a character named Hackerman HACKS TIME. The authors seem to wink: obviously, nowadays such "hacking" can't be taken seriously; it stayed in history next to the keytar and the mullet. But we all grew up on this silly stuff, we love it in our own way, and now we want to turn every knob all the way up, post-ironically and nostalgically.
 
-All of this was reflected in music too. Genres like vaporwave emerged, deliberately exploiting nostalgia for a (partly imaginary) past. Vaporwave is usually too relaxed to count as cyberpunk. But there are some overlaps: for example, the music of the project 2814 was called "dreampunk" and described as "like a night drive along a highway of a dreamed cyber-future".
+All of this was reflected in music too. Genres like vaporwave emerged, deliberately exploiting nostalgia for a (partly imaginary) past. Vaporwave is usually too relaxed to count as cyberpunk. But there are some overlaps: for example, the music of the project 2814 was called "dreampunk" and described as "like a night drive along a highway of a dreamed cyber-future". You can feel it from the album cover alone:
 
 https://www.youtube.com/watch?v=F9L4q-0Pi4E
 
@@ -231,30 +235,37 @@ From the 80s legacy, Carpenter Brut draws on horror films as well as music; even
 
 https://www.youtube.com/watch?v=er416Ad3R1g
 
-The words "dark" and "synth" can also end up side by side in descriptions of other contemporary bands that sound different, for example the Russian duo AIGEL. Ilya Baramia once told me that when the band toured the US, people there associated them with the term darkwave, which came as a surprise: "For us, 'darkwave' is something from the days of old post-punk."
+The words "dark" and "synth" can also end up side by side in descriptions of other contemporary bands that sound different, for example the Russian duo AIGEL. Ilya Baramia said that when the band toured the US, people there associated them with the term darkwave, which came as a surprise: "For us, 'darkwave' is something from the days of old post-punk."
 
-I asked him "what is cyberpunk music for you", and first Ilya named the 90s releases of the Warp label, and then recalled many more, from Skrillex to the drift phonk artist (honestly, I only vaguely know what that term means) Kordhell.
+I asked him "what is cyberpunk music for you", and first Ilya named the 90s releases of the Warp label, and then recalled many more, from Skrillex to the drift phonk artist (honestly, I only vaguely know what that means) Kordhell.
 
-Of the ones he named, I now listen to the new bands Brutalismus 3000 and Bassvictim, which partly recall Crystal Castles: they're all duos with a shouting female vocalist and abrasive electronics. I don't know what they themselves would say about associations with cyberpunk, or how much the 80s inspire them, but I feel some connection.
+Of the ones he named, I now listen to the new bands Brutalismus 3000 and Bassvictim, which partly recall Crystal Castles: they're all duos with abrasive electronics and a shouting female vocalist. I don't know what they themselves would say about associations with cyberpunk, or how much the 80s inspire them, but I feel some connection.
 
 ---
 
 ## Answer 8: Generative music {#option-8}
-After ChatGPT appeared, many people started saying we've lived to see a kind of cyberpunk: artificial intelligence was always its most important theme. And AI music generation services like Suno have revived the old debates about "human and machine": "So now it's going to play for us by itself, is it?" So however you feel about this music, it's a cyberpunk phenomenon that needs to be thought through.
+
+After ChatGPT appeared, many people started saying we've lived to see a kind of cyberpunk: artificial intelligence was always its most important theme. And AI music generation services like Suno have revived the old debates about "human and machine": "So now it's going to play for us by itself, is it?"
+
+So however you feel about this music, it's a cyberpunk phenomenon that needs to be thought through.
+
+![The Suno generation box under the heading "Turn your thoughts into music", with the prompt in Russian: "Robot, compose a masterpiece. Make no mistakes"](../images/cybersound/suno.png)
 
 Some hate it: "Suno is a slop machine parasitizing on human creativity". Others call them Luddites: this is the future, they say, and you're too blinkered to see it, just as people at first criticized every new genre (jazz, rock, electronic music).
 
 For me personally, on the one hand, most generated tracks sound boring and "statistically average". Sure, if you put a hundred live post-punk bands through a neural meat grinder, you can get the minced result of a "spherical cow in a vacuum": a hundred-and-first band that sounds like all hundred at once. But was there really a shortage of those before? What's interesting isn't the millionth clone but something unique.
 
-But on the other hand, many live musicians also feel to me like formulaic "neural networks". I can listen to that same post-punk thinking "aren't you tired of all wallowing in the aesthetics of bleak commuter suburbs in exactly the same way". They all model themselves on some Ian Curtis or other, and so to me they all lose from the start: what's more interesting isn't to "sound like Curtis" but to be a new figure of Curtis's stature, someone others model themselves on.
+But on the other hand, many live musicians also feel to me like formulaic "neural networks". That same post-punk sometimes makes me think "aren't you tired of all wallowing in the aesthetics of bleak commuter suburbs in exactly the same way". They all model themselves on some Ian Curtis or other, and so to me they all lose from the start: what's more interesting isn't to "sound like Curtis" but to be a new figure of Curtis's stature, someone others model themselves on.
 
 So I have one question for live music and generated music alike: what is there that isn't formulaic? And here I'll tell you about the cases I find interesting.
 
 It's worth starting with the fact that people tried to "generate music" long before LLMs. And by the way, what is "generative music", anyway? When people don't compose the piece itself but create a system for pieces?
 
+Strictly speaking, then, a wind chime is such a system too. The music arises from the wind, and the person doesn't know in advance exactly what it will turn out to be.
+
 ![](../images/cybersound/chimes.jpg)
 
-Strictly speaking, then, wind chimes hung on a porch are such a system too. The music arises from the wind, and the person doesn't know in advance exactly what it will turn out to be. Mozart is credited with a «Musical Dice Game», where ready-made elements are combined by random choice. And in the mid-20th century, the composer Iannis Xenakis, developing such ideas, introduced the concept of "stochastic music", which brings to mind that LLMs are now sometimes called "stochastic parrots" (though of course, back then it wasn't yet about "composing from a prompt" at all).
+Mozart is credited with a «Musical Dice Game», where ready-made elements are combined by random choice. And in the mid-20th century, the composer Iannis Xenakis, developing such ideas, introduced the concept of "stochastic music", which brings to mind that LLMs are now sometimes called "stochastic parrots" (though of course, back then it wasn't yet about "composing from a prompt" at all).
 
 Later, Brian Eno became an enthusiast of "generative music". For example, in 2017 he released the album «Reflection» in two versions. The regular one consists of a single [track](https://www.youtube.com/watch?v=NKAtp6qMlSs) almost an hour long. The second is an iOS app based on the album that can generate music endlessly. Eno's comment is interesting:
 
