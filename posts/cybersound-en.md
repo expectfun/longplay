@@ -273,17 +273,17 @@ Even before the current hype, Brian Eno became an enthusiast of "generative musi
 
 ![The cover of Brian Eno's album «Reflection»: Eno's face, barely visible in the dark, in a dim warm light](../images/cybersound/eno.jpg)
 
-I like this idea, but ambient is the simpler case: there are no lyrics, for one. And what was happening at the time of «Reflection» with generating the kind of music we're more used to? In 2016, the classic paper «Attention Is All You Need», which laid the foundation for today's LLMs, hadn't come out yet, but the neural networks of the time were already making headlines, for example by beating humans at Go. And the music project «Нейронная оборона» ("Neural Defense") appeared. The ML researchers Ivan Yamshchikov and Alexey Tikhonov tried applying the methods of the time to create songs in the style of Yegor Letov, the frontman of the Russian punk band Grazhdanskaya Oborona ("Civil Defense", known as GO).
+I like this idea, but ambient is the simpler case: there are no lyrics, for one. And what was happening back then with generating other kinds of music? In 2016, there were no modern LLMs yet (their foundation was laid by the paper «Attention Is All You Need» in 2017), but older neural networks were already making headlines. That was when, for example, machines beat live players at Go. And the music project «Нейронная оборона» ("Neural Defense") appeared: the ML researchers Ivan Yamshchikov and Alexey Tikhonov tried applying the methods of the time to create songs in the style of Yegor Letov, the frontman of the Russian punk band Grazhdanskaya Oborona ("Civil Defense", known as GO).
 
-His manner was easy to recognize there, but it was also easy to dismiss the project as "just a copycat": like street musicians who diligently imitate Viktor Tsoi but will never compare to him. And the Russian journalist Yuri Saprykin elegantly summed up his attitude at the time: "Machines may have learned to play Go, but they haven't learned to play GO."
+It really was easy to recognize "whose lyrics these were styled after". But it was also easy to criticize the project from the angle of "it's just a copycat": like street musicians who diligently imitate Viktor Tsoi but will never compare to him. And the Russian journalist Yuri Saprykin elegantly summed up his attitude at the time: "Machines may have learned to play Go, but they haven't learned to play GO."
 
-And now, 10 years later, Yamshchikov has again released a record made with modern neural networks. His joint project with Mitya Puzyrev, «Горы» ("Mountains"), released the EP «Жестокаин» (disclaimer: I'm biased here, because Mitya and I were in the same class at school). I especially like the track «[Переучёт](https://www.youtube.com/watch?v=tRN3o3zeNmY)» ("Stocktaking"), but in the context of cyberpunk the most fitting is «Мясные машины» ("Meat Machines"):
+And now, 10 years later, Yamshchikov has again released a record made with modern neural networks. His joint project with Mitya Puzyrev, «Горы» ("Mountains"), released the EP «Жестокаин» (disclaimer: I'm biased here, because Mitya and I were in the same class at school). I especially like the track «[Переучёт](https://www.youtube.com/watch?v=CJPwjG8dY5M)» ("Stocktaking"), but in the context of cyberpunk the most fitting seems to be «Мясные машины» ("Meat Machines"):
 
 https://www.youtube.com/watch?v=9dWLqv3UIXY
 
-Suno was used to make this record. But instead of banal prompts like "make a rock hit, don't make mistakes", they first wrote the lyrics themselves, then performed them themselves, and then fed Suno the resulting recording together with the lyrics and tags. And what came out was the service's version, taking all these components into account. So what's the right name for this kind of work with a model: "generation" or "transformation"?
+Suno was used to make this record. But instead of banal prompts along the lines of "make a rock hit yourself", they first wrote the lyrics themselves, then performed them themselves, and then fed Suno the resulting recording together with the lyrics and tags. And what came out was the service's version, taking all these components into account. So what's the right name for this kind of work with a model: "generation" or "transformation"?
 
-At my request, Mitya told me about it (translated from Russian):
+I asked Mitya for the details (translated from Russian):
 
 *"The idea is to feel out the system's capabilities and its understanding of music, which is sometimes quite strange, and to collaborate with it. Sometimes we managed to play on the contrast between the tags, the lyrics and the sound; sometimes, on the contrary, the contrast led to a flatter result (but roughly the same thing happens in 'ordinary' human creativity, too).*
 
@@ -307,28 +307,31 @@ I put a question to Ivan Yamshchikov too, but since he was also involved in «Н
 
 Another phenomenon in 2026's generative music that I found curious was "slopcore". You can date it from the video «[Escape Velocity](https://www.youtube.com/watch?v=C3fxudvU-UU)», which the Twitter user anabology released in September.
 
-AI music is often criticized for reasons like "slop", "artificial", "plagiarism". And here all of that bug was made into a feature. Slop? It says "slopcore" right there; if you don't like it, don't click. LLM performers are "artificial"? Sure, and the image of the singer Claudia is built on exactly that, as with Kraftwerk. LLMs use other people's data? Well, the whole text here is deliberately assembled from San Francisco AI memes.
+AI music is often criticized for reasons like "slop", "artificial", "plagiarism". And here all of that bug was made into a feature. Slop? It says "slopcore" right there; if you don't like it, don't click. LLM performers are "artificial"? Sure, and the image of the singer Claudia is built on exactly that. LLMs use other people's data? Well, the whole text here is deliberately assembled from San Francisco AI memes.
 
-«Escape Velocity» got noticed by people like Elon Musk, and its author set up a dedicated site, claudia.gallery, so that anyone could point their AI agent at it and make their own video with the same heroine. Lots of videos appeared: most of them boring, I think, but some more interesting (for example, a [French version](https://www.youtube.com/watch?v=D-VaEIHanQA) from an AI singer who sings about how everyone "counts her fingers" looking for proof that "it's AI"). Out of curiosity, I also tried making a video with Claudia about how different models can interact (and its [repost](https://x.com/SXSIcom/status/2130922361490940275) got retweeted on Elon Musk's account too). To my mind, what came out isn't exactly good music but rather a funny meme song for a single listen: I've long loved making memes, and now I can make them as music videos.
+To me, this is close to Kraftwerk's approach: "Sure, we're robots, so what?"
 
-But the genre's main song became «Working as Intended» by the previously unknown author Telosapien, which has already passed a million views on YouTube.
+«Escape Velocity» got noticed by people like Elon Musk, and its author set up a dedicated [site](https://claudia.gallery) so that other people making their own videos could tell an AI agent "use this heroine". Lots of videos with her appeared. Most of them are boring, I think, but some are more interesting: for example, a [French version](https://www.youtube.com/watch?v=D-VaEIHanQA) from an AI singer who sings about how everyone "counts her fingers" looking for proof that "it's AI". Out of curiosity, I also tried making a [video](https://www.youtube.com/watch?v=lgmAMS3y1YY). To my mind, what came out isn't exactly good music but rather a funny meme song for a single listen. That's pleasing in its own way: I've long loved making image memes, but before, I couldn't have made a music-video meme.
+
+And the main slopcore song became «Working as Intended» by the previously unknown author Telosapien, which has racked up millions of views.
 
 https://www.youtube.com/watch?v=Z6_ENp_fO_Y
 
-What sets it apart? I think, first of all, the lyrics. There's already a glut of videos with Claudia, but people often just prompt something like "sing about GTA 6", and what comes out is something like a rhyming tag cloud. It has rhyme and meter, and the words fit the topic, but... there's no coherent story in them, no intrigue, no development, no strong authorial stance, no sharp finds, no jokes.
+What sets it apart from the others? I think, first of all, the lyrics. I suspect people usually just prompt "sing about GTA 6", leaving the lyrics up to the AI model, and they come out as something like a tag cloud. There's rhyme and meter, all the words fit the topic, but... there's no coherent story in them, no intrigue, no development, no strong authorial stance, no sharp finds, no jokes.
 
-«Working as Intended» has all of that: it's a vivid warning song about the social dangers of AI. My first guess was that here a person either wrote the lyrics entirely themselves or steered the LLM very carefully to get something other than standard slop. And later the author confirmed it: "Lyrics are significantly human (though AI-assisted)".
+«Working as Intended» has all of that. It's a vivid warning song about the social dangers of AI, where every word seems to be in its place. My first guess was that here a person either wrote the lyrics entirely themselves or steered the LLM very carefully to get something other than standard slop. And later the author confirmed it: "Lyrics are significantly human (though AI-assisted)".
 
-In the end, the lyrics were even [broken down](https://www.youtube.com/watch?v=N5FYfFk5KtM) on a channel about ordinary songs by live musicians. Some YouTubers debated the song, with takes like "I hate that it's good". A [Russian version](https://www.youtube.com/watch?v=yeb8BSlzX9s) appeared. But what I liked most is that the song got a [live cover](https://www.youtube.com/watch?v=1oEPRGE4S7w). While some people complain that "machines are taking music away", here a singer just went... and calmly took it back.
+In the end, these lyrics were even [broken down](https://www.youtube.com/watch?v=N5FYfFk5KtM) on a channel about ordinary songs by live musicians. Some YouTubers debated the song, with takes like "I hate that it's good". A [Russian version](https://www.youtube.com/watch?v=yeb8BSlzX9s) appeared. But what I liked most is that a [live cover](https://www.youtube.com/watch?v=1oEPRGE4S7w) appeared. While some people complain that "machines are taking music away", here a singer just went... and calmly took it back.
 
-I wanted to "take" the song back for people too, by making a primitive karaoke version of it (just turning the vocals down). The job of "downloading and processing Claudia" I gave, of course, to Claude.
+I wanted to "take" the song back for people too, by making a primitive karaoke version of it (just turning the vocals down). The job of making that file I gave, of course, to an AI agent.
 
-And as a parting shot, I tried the most self-referential thing of all: I fed Claude the draft of this very post and said "make a cyberpunk song with this in mind, and have Claudia perform it".
+And as a parting shot, I tried to take it all to its apex like this: I fed Claude the draft of this very post and said "make a cyberpunk song with this in mind, and have Claudia perform it".
 
 ---
 
 ## Finale: what this post generated {#finale}
-I gave an LLM this whole text as input, essentially turning it into one huge prompt. For a pure experiment in "what will the AI decide to make", it would probably be ideal not to state any wishes at all about "how the song itself should sound". But I did end up with a few wishes, which I decided to include in the post itself:
+
+I gave an LLM this whole text as input, essentially turning it into one huge prompt. For a pure experiment in "what will the AI decide to make", it would probably be ideal not to state any wishes at all about "how the song itself should sound". But I did end up with a few wishes, and I included them in the text of the post:
 
 I wanted the tension to build gradually to a climax instead of the standard verse-chorus. I wanted English as the main language, but with the model free to use others too (Russian, Arabic, Turkish, whatever). I wanted both singing and fast hip-hop rapping with alliteration. Dark electronic music with female vocals. A video using the AI singer from claudia.gallery, with something happening in it all the time.
 
@@ -336,34 +339,28 @@ The main model in the project was Opus 5.5: it ran the process and wrote the lyr
 
 https://www.youtube.com/watch?v=bNXTFkj_HqI
 
-To me it sounds standard. What's curious is how easily it switches between styles and languages: it copies other artists, but very different ones within a single song.
+To me it sounds standard (though it's curious that it can switch so easily between different languages and singing styles). But in places I liked how quotes from this post are played on. The line "died for somebody's sins, but not mine", after Patti Smith and Billy Idol, got yet another incarnation, and the words "Meat Machines" from Ivan Yamshchikov's lyrics got a symmetrical reply.
 
-On the other hand, in places I liked how quotes from this post are played on. The line "died for somebody's sins, but not mine", after Patti Smith and Billy Idol, got yet another incarnation, and the words "Meat Machines" from Ivan Yamshchikov's lyrics got a symmetrical reply.
+And what I liked most was the overall concept. The model took my reasoning about the "averageness" of AI generations and argued with it. At the start, it makes the most stereotypical and banal cyberpunk possible ("Neon rain on chrome…"). And then it ironically remarks, roughly: "Sure, that was the most probable line; probable stuff I can churn out by the mile"… and supposedly starts raising its own "temperature" parameter.
 
-But what I liked most was the concept. The model took my reasoning about the "averageness" of AI generations and argued with it. In the video, it first makes the most stereotypical and banal cyberpunk possible ("Neon rain on chrome…"). And then it ironically remarks, roughly: "Sure, that was the most probable line; probable stuff I can churn out by the mile"… and supposedly starts raising its own "temperature" parameter.
+It's a witty objection. In reality, the temperature parameter works like this: if it's set to zero, an AI model always picks the "most probable" of the possible continuations of a phrase. And then, given the same input, it may answer exactly the same way every time, like a robot. Raise the temperature, and less probable options become more likely to be used, so the result can be something interesting, or just random garbage.
 
-It's a witty objection. In reality, the temperature parameter works like this: if it's set to zero, an AI model always picks the "most probable" of the possible continuations of a phrase. And then, given the same input, it may answer exactly the same way every time, like a robot. Raise the temperature, and less probable options become more likely to be used.
-
-So the higher the temperature, the more varied and unexpected the answers, but the further they stray from the maximum probability. So the result can be something interesting, or just random garbage.
-
-In the video's story, as the heroine raises the temperature, she starts choosing less and less predictable options, becoming less formulaic. She goes up to 2.0, where things usually turn into semi-random nonsense (fittingly, people have "fever dreams"; this is similar). Then she kills her former "average version of herself" and rewrites herself.
-
-And then she reworks her first line about "neon rain". Instead of the most banal neon, she picks the opposite from this post: a word that in the training datasets was surely very far from the word "cyberpunk". The name of the station: «Шелепиха», Shelepikha.
+In the video's story, the heroine raises her own temperature, and in the end kills her former "average version of herself" and rewrites herself. Then she changes her first line about "neon rain". Instead of the most banal neon, she picks the opposite from this post: a word that in the training datasets was surely very far from the word "cyberpunk". The name of the station: «Шелепиха», Shelepikha.
 
 ![The same photo of Shelepikha station at night as at the start of the post](../images/cybersound/01.jpg)
 
-The photo at the beginning of the post was taken by the photographer Aleksandr Popov, who generally [shoots](https://unsplash.com/@5tep5) Moscow and other cities "the cyberpunk way". I like his photos in general, and this one especially for its contrast. (I asked him about cyberpunk music too; it turned out that for him the genre is associated with techno.)
+The photo at the beginning of the post was taken by the photographer Aleksandr Popov, who generally [shoots](https://unsplash.com/@5tep5) Moscow and other cities "the cyberpunk way". (I asked him about cyberpunk music too; it turned out that for him the genre is associated with techno.) What I like here is the contrast between the overall atmosphere and the name of the station.
 
 Shelepikha was originally the name of a village that later became part of Moscow. And now you can see Moscow City, the skyscraper business district, from this station, so the views there really are somewhat cyberpunk. I've been there myself on my way to a concert by the Russian rapper ATL, so the place holds personal memories for me, and they strengthen the photo's effect.
 
 The AI model has never been there, but it thought to google the name and concluded that this was a good resolution for the video. At the start there was a stereotypical cyberpunk backdrop from a city that doesn't exist. At the end there's a specific real place that looks less spectacular but is more unique and more human.
 
-Of course, the "AI becomes more human" plot isn't new. Thanks to all kinds of writers, it has entered training datasets in lots of variations. But the execution here turned out interesting to me.
+Of course, the "AI becomes more human" plot isn't new. But I like how it's executed here.
 
-By the way, the model "rewriting itself" in the story (changing its own weights) is of course artistic fiction: models can't do that yet.
+By the way, the model "rewriting itself" in the story is artistic fiction: models can't do that yet. But generally speaking, the ultimate goal of AI research is roughly for "AI to learn to improve itself".
 
-But generally speaking, the ultimate goal of AI research is roughly for models to be able to "improve themselves". How far we are from that goal is hard to say. And what will happen if it's achieved is even harder.
+Whether that goal will be reached is hard to say. What will happen if it is, is even harder to say. But it looks like in 2026 we got noticeably closer to it. And now predicting anything at all for 2027 is difficult. It may turn out to be the strangest year in human history.
 
-So maybe this post will need a sequel someday, if reality becomes even more cyberpunk and that gives rise to new music.
+So maybe this post will need a sequel someday, if reality becomes even more cyberpunk and that gives rise to some completely new music.
 
 In 1967, Jim Morrison sang the line "strange days have found us". In 1995, a cyberpunk film was named after it. In 2026, I feel that now strange days really have found us. Happy birthday, Sasha.
