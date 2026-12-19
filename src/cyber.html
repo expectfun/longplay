@@ -3,8 +3,8 @@
 <!-- part: head -->
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
 <script>
-  // the post's mode, before anything is drawn: off = the blue pill, or the theme knob turned past cyber,
-  // the normal page; anything else, nothing saved included, is cyber, the post's own look
+  // the post's mode, before anything is drawn: off = the blue pill taken, the normal page; anything else,
+  // nothing saved included, is cyber, the post's own look
   try {
     if (localStorage.getItem('lp-cyber') !== 'off') document.documentElement.dataset.cyber = 'on';
   } catch (e) { document.documentElement.dataset.cyber = 'on'; }
@@ -52,11 +52,28 @@
   .pill[aria-pressed="true"] .capsule::after { display: none; }
   .pill[aria-pressed="true"] .note { display: none; }
   .pill[aria-pressed="true"] .taken { display: block; }
-  .pills-stay { width: 100%; margin: 4px 0 0; text-align: center; font: 14px/1.4 system-ui, -apple-system, sans-serif; color: var(--muted); }
-  :root[data-cyber] .pills-stay { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-size: 13px; }
 
-  /* the theme knob's fourth position, cyber (src/knob.html): its mark, a bolt, in the neon's own pink */
-  :root[data-cyber] .knob .mark-cyber { color: #ff2e88; filter: drop-shadow(0 0 2px #ff2e88); }
+  /* ---------- the blue pill in the top bar, right of the theme knob: the same switch as the one in the text ----------
+     In cyber it's alone there: cyber has its own colours, so the knob is away. Taken, it stays in its place as an
+     outline, and the knob for light and dark comes back beside it; a click on it again is back to cyber. */
+  .cyber-switch-wrap { position: relative; display: inline-flex; align-items: center; }
+  .cyber-switch {
+    display: flex; align-items: center; justify-content: center; width: 42px; height: 37px; padding: 0; margin: 0;
+    border: 0; border-radius: 6px; background: none; cursor: pointer;
+  }
+  .cyber-switch:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .cyber-switch .capsule { width: 30px; height: 12px; margin: 0; border-radius: 6px; }
+  .cyber-switch .capsule::after { left: 7px; right: 13px; top: 2.5px; height: 1.6px; }
+  @media (hover: hover) { .cyber-switch:hover .capsule { transform: rotate(-4deg) scale(1.1); } }
+  .cyber-switch[aria-pressed="true"] .capsule {
+    background: none; box-shadow: none; outline: 1.3px dashed var(--c2); outline-offset: -1.3px; opacity: .8;
+  }
+  .cyber-switch[aria-pressed="true"] .capsule::after { display: none; }
+  :root[data-cyber] .knob-wrap { display: none; }
+  /* its words: under it, kept to the right edge, as it's the last thing in the top bar */
+  .cyber-switch-wrap .knob-label { left: auto; right: 0; transform: none; }
+  .cyber-switch-wrap:hover .knob-label, .cyber-switch:focus-visible + .knob-label { opacity: 1; }
+  :root[data-cyber] .cyber-switch-wrap .knob-label { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-size: 13px; }
 
   /* ---------- cyber: neon on near-black, scanlines ---------- */
   /* after the light and dark rules, which it overrides whatever the knob says (side B's teal included) */
@@ -178,6 +195,13 @@
     .pill { width: 100%; }
   }
 </style>
+<!-- part: switch -->
+<span class="cyber-switch-wrap">
+  <button type="button" class="cyber-switch pill-blue" id="cyberSwitch" aria-pressed="false" data-wake="{{t_wake}}" data-back="{{t_back}}">
+    <span class="capsule" aria-hidden="true"></span>
+  </button>
+  <span class="knob-label" id="cyberSwitchLabel" aria-hidden="true"></span>
+</span>
 <!-- part: pills -->
 <div class="pills" id="pills" role="group" aria-label="{{t_pills}}">
   <button type="button" class="pill pill-blue" aria-pressed="false">
@@ -188,7 +212,6 @@
     <span class="capsule" aria-hidden="true"></span>
     <b>{{t_red}}</b><span class="note">{{t_red_note}}</span>
   </a>
-  <p class="pills-stay">{{t_stay}}</p>
 </div>
 <!-- part: script -->
 <div class="crt" id="crt" aria-hidden="true" data-rain="{{cyber_rain}}"><i></i><i></i><b></b></div>
@@ -196,63 +219,61 @@
 (() => {
   const root = document.documentElement;
   const blue = document.querySelector('#pills .pill-blue'), red = document.getElementById('pillRed');   // none if the post has no {{pills}}
-  const lights = document.getElementById('lights'), crt = document.getElementById('crt');
+  const top = document.getElementById('cyberSwitch'), topLabel = document.getElementById('cyberSwitchLabel');
+  const crt = document.getElementById('crt');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let on = 'cyber' in root.dataset, stopMoving = null, pending = null;
+  let on = 'cyber' in root.dataset, stopMoving = null, pending = null, hideLabel;
 
-  function point() { if (blue) blue.setAttribute('aria-pressed', !on); }
+  // both blue pills, in the text and in the top bar, say the same: taken or not
+  function point() {
+    if (blue) blue.setAttribute('aria-pressed', !on);
+    top.setAttribute('aria-pressed', !on);
+    topLabel.textContent = on ? top.dataset.wake : top.dataset.back;
+    top.setAttribute('aria-label', topLabel.textContent);
+  }
+  function showLabel(ms) {
+    topLabel.classList.add('show');
+    clearTimeout(hideLabel);
+    hideLabel = setTimeout(() => topLabel.classList.remove('show'), ms);
+  }
   function store() { try { localStorage.setItem('lp-cyber', on ? 'on' : 'off'); } catch (e) {} }
   function apply() {
     if (on) root.dataset.cyber = 'on'; else delete root.dataset.cyber;
     if (on && !stopMoving && !reduced) stopMoving = moving();   // reduced motion: the look, standing still
     if (!on && stopMoving) { stopMoving(); stopMoving = null; }
-    document.dispatchEvent(new Event('lp-cyber'));   // heard by the theme knob, which points at cyber while we're on
   }
 
-  // How the page changes: the blue pill is a blink, waking up on the normal page; into cyber, from the spat-out
-  // pill or the knob, the rain floods the screen and draws back to the margins; out of it from the knob the room
-  // lights dim, as between the knob's light and dark.
-  function set(next, how) {
+  // How the page changes: the blue pill is a blink, waking up on the normal page; back into cyber, the pill spat
+  // out, the rain floods the screen and draws back to the margins.
+  function set(next) {
     if (next === on) return;
     on = next;
     point();
     store();
     clearTimeout(pending);
     if (reduced) return apply();
-    if (how === 'blue') {
+    if (!on) {
       crt.classList.remove('dark', 'on', 'blink'); void crt.offsetWidth; crt.classList.add('blink');
       clearTimeout(crt.timer);
       crt.timer = setTimeout(() => crt.classList.remove('blink'), 850);
       pending = setTimeout(apply, 340);   // while the eyes are shut
       return;
     }
-    if (on) {
-      burst(RAIN);
-      pending = setTimeout(apply, 450);   // under the downpour
-      return;
-    }
-    if (!lights.animate) return apply();
-    lights.getAnimations().forEach(a => a.cancel());
-    lights.animate([{ opacity: 0 }, { opacity: .9 }], { duration: 160, easing: 'ease-in', fill: 'forwards' })
-      .onfinish = () => {
-        apply();   // the latest choice, if clicks came quicker than the fade
-        lights.animate([{ opacity: .9 }, { opacity: 0 }], { duration: 380, easing: 'ease-out', fill: 'forwards' });
-      };
+    burst(RAIN);
+    pending = setTimeout(apply, 450);   // under the downpour
   }
 
   point();
   apply();
 
-  // the theme knob turned to cyber, or past it
-  document.addEventListener('lp-cyber-set', ev => set(ev.detail));
-
-  // the blue pill: take it, or spit it out and come back to cyber
-  if (blue) blue.addEventListener('click', () => {
-    const taking = on;
-    set(!on, on ? 'blue' : '');
-    // awake on the normal page: the theme knob shows its position for a moment, where light and dark are now
-    if (taking) setTimeout(() => document.dispatchEvent(new Event('lp-knob-hint')), 700);
-  });
+  // the blue pill, in the text or in the top bar: take it, or spit it out and come back to cyber. Awake, the one
+  // in the top bar says for a moment how to get back, right where it was clicked if that was it
+  function toggle() {
+    set(!on);
+    if (!on) setTimeout(() => showLabel(2600), 700);
+  }
+  if (blue) blue.addEventListener('click', toggle);
+  top.addEventListener('click', toggle);
 
   // the red pill: black, the TV powers on to the dead channel's static, and the City; the reader finds the post
   // again where it waits there (data-hint-to: the listening booth, or the library terminal), the white rabbit leading.

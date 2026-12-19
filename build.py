@@ -32,8 +32,8 @@ UI = {
         'toc': 'Содержание', 'intro': 'Вступление', 'h_link': 'Ссылка на этот раздел',
         'knob': {'auto': 'авто', 'light': 'светлая', 'dark': 'тёмная', 'autoLong': 'авто, как в системе',
                  'aria': 'Тема: {mode}. Нажмите, чтобы переключить.'},
-        # cyber posts: the knob's fourth position, and the pills after the intro
-        'cyber': {'knob': 'кибер',
+        # cyber posts: the blue pill in the top bar (in cyber, and its hint out of it), and the pills after the intro
+        'cyber': {'wake': 'Синяя таблетка: проснуться на обычном сайте', 'back': 'Вернуться в кибер',
                   'pills': 'Синяя или красная таблетка',
                   'blue': 'Синяя таблетка', 'blue_note': 'проснуться на обычном сайте',
                   'red': 'Красная таблетка', 'red_note': 'узнать, насколько глубока кроличья нора',
@@ -41,8 +41,7 @@ UI = {
                   # a message on the City's HUD a few seconds after the reader arrives there, typed line by line (|)
                   'city_hint_head': 'Входящее · отправитель неизвестен',
                   'city_hint': 'Тук-тук.|Пост ждёт.|Следуй за белым кроликом.',
-                  'taken': 'принята. Нажмите, чтобы выплюнуть и вернуться в кибер',
-                  'stay': 'Или не берите никакую: листайте дальше и останетесь здесь.'},
+                  'taken': 'принята. Нажмите, чтобы выплюнуть и вернуться в кибер'},
     },
     'en': {
         'back': 'Back to the record', 'tracks_nav': 'Other tracks',
@@ -58,15 +57,14 @@ UI = {
         'toc': 'Contents', 'intro': 'Intro', 'h_link': 'Link to this section',
         'knob': {'auto': 'auto', 'light': 'light', 'dark': 'dark', 'autoLong': 'auto, follows the system',
                  'aria': 'Theme: {mode}. Click to change.'},
-        'cyber': {'knob': 'cyber',
+        'cyber': {'wake': 'Blue pill: wake up on the ordinary site', 'back': 'Back to cyber',
                   'pills': 'Blue pill or red pill',
                   'blue': 'Blue pill', 'blue_note': 'wake up on the ordinary site',
                   'red': 'Red pill', 'red_note': 'see how deep the rabbit hole goes',
                   'city_url': 'https://expectfun.github.io/city/',   # the City's English version is on its way
                   'city_hint_head': 'Incoming · sender unknown',
                   'city_hint': 'Knock, knock.|The post is waiting.|Follow the white rabbit.',
-                  'taken': 'taken. Click to spit it out and go back to cyber',
-                  'stay': 'Or take neither: keep scrolling and you stay right here.'},
+                  'taken': 'taken. Click to spit it out and go back to cyber'},
     },
 }
 
@@ -242,16 +240,16 @@ def social_meta(title, desc, url, image, lang, og_type='website', published='', 
     return '\n' + '\n'.join(tags)
 
 
-def knob_text(lang, cyber=False):
-    """The knob's position names; a cyber post's knob has a fourth, cyber."""
-    text = {**UI[lang]['knob'], **({'cyber': UI[lang]['cyber']['knob']} if cyber else {})}
-    return html.escape(json.dumps(text, ensure_ascii=False))
+def knob_text(lang):
+    """The knob's position names."""
+    return html.escape(json.dumps(UI[lang]['knob'], ensure_ascii=False))
 
 
 def cyber_parts(meta, lang):
-    """theme: cyber in the front matter: the pills (where the post has a {{pills}} line, after its intro)
-    and the cyber looks, all from src/cyber.html, whose parts go to {{cyber_head}} and so on."""
-    names = ('head', 'pills', 'script')
+    """theme: cyber in the front matter: the pills (where the post has a {{pills}} line, after its intro),
+    the blue pill in the top bar and the cyber looks, all from src/cyber.html, whose parts go to {{cyber_head}}
+    and so on."""
+    names = ('head', 'switch', 'pills', 'script')
     if meta.get('theme') != 'cyber':
         return {f'cyber_{n}': '' for n in names}
     t = UI[lang]['cyber']
@@ -360,7 +358,7 @@ def build_post(meta, body, sides, pairs, posts):
         ),
         'alternates': alternates(alt_urls) if len(alt_urls) > 1 else '',
         't_back': ui['back'],
-        'knob_text': knob_text(lang, meta.get('theme') == 'cyber'),
+        'knob_text': knob_text(lang),
         **cyber,
         'side': side,
         'body_class': 'draft' if meta['draft'] else '',
