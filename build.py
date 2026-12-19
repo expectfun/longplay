@@ -130,11 +130,16 @@ def youtube_block(vid, lang):
 
 
 def split_cover(md, cover):
-    """The cover is shown above the text: take it out of the body, keeping its caption for the header."""
-    m = re.match(r'\s*!\[[^\]]*\]\(' + re.escape(cover) + r'\)[ \t]*\n(?:\*(.+)\*[ \t]*\n)?', md)
+    """The cover is shown above the text: take it out of the body, keeping its caption and alt text for the header."""
+    m = re.match(r'\s*!\[([^\]]*)\]\(' + re.escape(cover) + r'\)[ \t]*\n(?:\*(.+)\*[ \t]*\n)?', md)
     if not m:
-        return md, ''
-    return md[m.end():], m.group(1) or ''
+        return md, '', ''
+    return md[m.end():], m.group(2) or '', m.group(1)
+
+
+def cover_alt_attrs(alt, caption):
+    """The cover's alt text, also shown on hover (as its title) when there's no caption saying it already."""
+    return f'alt="{html.escape(alt)}"' + (f' title="{html.escape(alt)}"' if alt and not caption else '')
 
 
 def caption_html(cap):
@@ -315,8 +320,9 @@ def build_post(meta, body, sides, pairs, posts):
                      ('B' if meta.get('series') == 'other' else 'A', None))
     tracks = sides[side]
 
-    body, cover_caption = split_cover(body, meta['cover']) if 'cover' in meta else (body, '')
-    body_html = subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html', '--wrap=none'],
+    body, cover_caption, cover_alt = split_cover(body, meta['cover']) if 'cover' in meta else (body, '', '')
+    # gfm+attributes: a heading can set its own short anchor, ## Вариант 1: саундтреки {#option-1}
+    body_html = subprocess.run(['pandoc', '-f', 'gfm+attributes', '-t', 'html', '--wrap=none'],
                                input=preprocess(body, lang),
                                capture_output=True, text=True, check=True).stdout
     # in-page links were written for Obsidian (#Heading%20text); point them at pandoc's heading ids
@@ -361,7 +367,7 @@ def build_post(meta, body, sides, pairs, posts):
         'robots': '\n<meta name="robots" content="noindex">' if meta['draft'] else '',
         'title': html.escape(meta['title']),
         'hero': '' if 'cover' not in meta else
-                f'  <figure class="hero"><img src="{meta["cover"]}" alt="">'
+                f'  <figure class="hero"><img src="{meta["cover"]}" {cover_alt_attrs(cover_alt, cover_caption)}>'
                 + (f'<figcaption>{caption_html(cover_caption)}</figcaption>' if cover_caption else '') + '</figure>\n',
         # a page's subtitle sits where a post has its year: «Вкладыш» over «о проекте»
         'year': (ui['liner_sub'] if meta['page'] else ui['draft'] if meta['draft'] else meta.get('date', '')[:4]),
