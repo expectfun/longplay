@@ -135,8 +135,8 @@ def split_cover(md, cover):
     return md[m.end():], m.group(2) or '', m.group(1)
 
 
-def cover_alt_attrs(alt, caption):
-    """The cover's alt text, also shown on hover (as its title) when there's no caption saying it already."""
+def alt_attrs(alt, caption):
+    """An image's alt text, also shown on hover (as its title) when there's no caption saying it already."""
     return f'alt="{html.escape(alt)}"' + (f' title="{html.escape(alt)}"' if alt and not caption else '')
 
 
@@ -150,7 +150,7 @@ def preprocess(md, lang):
     # image + italic caption line -> figure
     def fig(m):
         alt, src, cap = m.group(1), m.group(2), m.group(3)
-        out = f'<figure><img src="{src}" alt="{html.escape(alt)}" loading="lazy">'
+        out = f'<figure><img src="{src}" {alt_attrs(alt, cap)} loading="lazy">'
         if cap:
             out += f'<figcaption>{caption_html(cap)}</figcaption>'
         return out + '</figure>'
@@ -365,7 +365,7 @@ def build_post(meta, body, sides, pairs, posts):
         'robots': '\n<meta name="robots" content="noindex">' if meta['draft'] else '',
         'title': html.escape(meta['title']),
         'hero': '' if 'cover' not in meta else
-                f'  <figure class="hero"><img src="{meta["cover"]}" {cover_alt_attrs(cover_alt, cover_caption)}>'
+                f'  <figure class="hero"><img src="{meta["cover"]}" {alt_attrs(cover_alt, cover_caption)}>'
                 + (f'<figcaption>{caption_html(cover_caption)}</figcaption>' if cover_caption else '') + '</figure>\n',
         # a page's subtitle sits where a post has its year: «Вкладыш» over «о проекте»
         'year': (ui['liner_sub'] if meta['page'] else ui['draft'] if meta['draft'] else meta.get('date', '')[:4]),

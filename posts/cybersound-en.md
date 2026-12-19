@@ -74,7 +74,7 @@ Here it's interesting to go chronologically. Today some people may hear the word
 
 In the 1920s, theremin performances seemed to audiences like something from another world ("How come you don't have to touch the instrument?"), and later its sound came in handy for science fiction films. In the mid-20th century, the avant-garde works of composers like Karlheinz Stockhausen provoked mixed reactions ("Is this really music?"), as befits them. In 1968, Wendy Carlos's album «Switched-On Bach» showed "look, Bach can be played on a synthesizer", and this the public found much easier to understand. In the 1970s, Germans like Tangerine Dream made "cosmic" music, and Brian Eno made ambient.
 
-![](../images/cybersound/carlos.jpg)
+![The cover of Wendy Carlos's album «Switched-On Bach»: a man dressed as Bach, wig included, stands in an old-fashioned room beside a huge modular Moog synthesizer](../images/cybersound/carlos.jpg)
 
 None of this is exactly cyberpunk, but it raised lots of questions for people about "the technological future". Often similar to how generative music is discussed now:
 
@@ -126,7 +126,7 @@ Billy Idol started out in the 1970s as a British punk (without any "cyber-"). In
 
 And in the 1990s he made another unexpected move, releasing a concept album called «Cyberpunk». Critics panned the record and fans didn't appreciate it; it scared off his old audience and didn't really find a new one. But although it's still customary to mention it as tasteless, I like it unironically.
 
-![](../images/cybersound/idol.jpg)
+![The cover of Billy Idol's album «Cyberpunk»: an acid-colored face that looks digitized, in purple and green pixels, with the word "Cyberpunk" in a pixel font](../images/cybersound/idol.jpg)
 
 The negativity toward it is no surprise. To exaggerate: imagine the Russian pop-rock band Zveri suddenly recording a gothic rock album. Their core audience would ask "what is this and why", and goths would say "our culture is not your costume, chase these pop posers out with rags".
 
@@ -161,7 +161,7 @@ It can be described not by genre but by atmosphere and associations instead. The
 
 I think if you took the main cyberpunk films and described them with adjectives, you'd get roughly the same. So it turns out nobody knows exactly "what cyberpunk music is", but this clearly is it.
 
-![](../images/cybersound/fsol.jpg)
+![The cover of The Future Sound of London's album «Dead Cities»: a grim face lit in blue, against a caged walkway tunnel above a city at night](../images/cybersound/fsol.jpg)
 
 And besides the album's tracks not really lending themselves to genre labels, they also differ a lot from each other. That's why on RateYourMusic it's tagged "big beat", "dark ambient", "downtempo" and "post-industrial" all at once. How many other records bring those together?
 
@@ -186,7 +186,7 @@ And if you think of the other "electronic Brits" of the 90s, from the hooligans 
 ## Answer 6, a concept hip-hop album: Deltron 3030, «Deltron 3030» (2000) {#option-6}
 Deltron 3030 is something like "Gorillaz before Gorillaz". It has three members, and one of them raps (Del the Funky Homosapien). When they got together to record the album, they brought in Damon Albarn for one song. And when, a bit later, Albarn started the "gorillas" himself, he brought in all three to record the debut album, and in places it came out similar to that very [joint song](https://www.youtube.com/watch?v=pxd_eDTbBMQ) of theirs.
 
-![](../images/cybersound/deltron.jpg)
+![The cover of the album «Deltron 3030»: a yellow-toned photo of silhouetted people on a curved ramp next to the huge sphere of the Perisphere](../images/cybersound/deltron.jpg)
 
 So without Deltron 3030, Gorillaz as we know them would hardly have appeared: for example, the verses of the hit «Clint Eastwood» are rapped by the same Del the Funky Homosapien. And the album «Deltron 3030» is an hour of his rapping about the dystopian world of the year 3030. The very first song already mentions "Neuromancer", "Matrix" and "Ghost in the Shell", so the sources of inspiration are clear.
 
@@ -215,7 +215,7 @@ Few new big works appeared, and the old ones began to look nostalgically dated. 
 
 And in some ways it was imagined correctly: technology and corporations really are playing an ever larger role, and far from always a positive one. But it happened without hordes of flashy replicants and implants. It all turned out more mundane: here's your cloud storage subscription, now pay rent for a virtual corner where your data is in someone else's hands. Here's your banking app, now your money is records in someone's database, and access is easy to cut off. And if you want a "neon aesthetic"... well, look at the shawarma signs reflected in the puddles at night. Only neon itself is out of fashion now; everyone has switched to LED.
 
-![](../images/cybersound/street.jpg)
+![A wet night street in a residential district: the neon crosses of pharmacies and a liquor store sign reflect in the puddles as a woman walks past](../images/cybersound/street.jpg)
 
 In this respect, the most accurate cyberpunk film looks like the one with a minimum of special effects: the forgotten «The Net» with Sandra Bullock. It had no flying cars, but the heroine's life depended heavily on what was written about her in other people's computers.
 
@@ -253,25 +253,25 @@ So however you feel about this music, it's a cyberpunk phenomenon that needs to 
 
 Some hate it: "Suno is a slop machine parasitizing on human creativity". Others call them Luddites: this is the future, they say, and you're too blinkered to see it, just as people at first criticized every new genre (jazz, rock, electronic music).
 
-For me personally, on the one hand, most generated tracks sound boring and "statistically average". Sure, if you put a hundred live post-punk bands through a neural meat grinder, you can get the minced result of a "spherical cow in a vacuum": a hundred-and-first band that sounds like all hundred at once. But was there really a shortage of those before? What's interesting isn't the millionth clone but something unique.
+For me personally, on the one hand, most generated tracks sound boring and "statistically average". Sure, if you put a hundred live post-punk bands through a neural meat grinder, you can get the minced result: a hundred-and-first band that sounds like all hundred at once. But was there really a shortage of those before? What's interesting isn't the millionth clone but something unique.
 
 But on the other hand, many live musicians also feel to me like formulaic "neural networks". That same post-punk sometimes makes me think "aren't you tired of all wallowing in the aesthetics of bleak commuter suburbs in exactly the same way". They all model themselves on some Ian Curtis or other, and so to me they all lose from the start: what's more interesting isn't to "sound like Curtis" but to be a new figure of Curtis's stature, someone others model themselves on.
 
-So I have one question for live music and generated music alike: what is there that isn't formulaic? And here I'll tell you about the cases I find interesting.
+So I have the same question for generated music as for live music: it's easy to come across heaps of boring stuff, but what is there that isn't formulaic? And here I'll tell you about the cases I find interesting.
 
-It's worth starting with the fact that people tried to "generate music" long before LLMs. And by the way, what is "generative music", anyway? When people don't compose the piece itself but create a system for pieces?
+It's worth starting with the fact that people tried to "generate music" long before LLMs. And by the way, what is "generative music", anyway? Is it when people don't compose the piece itself but create a system that creates pieces?
 
-Strictly speaking, then, a wind chime is such a system too. The music arises from the wind, and the person doesn't know in advance exactly what it will turn out to be.
+Strictly speaking, then, a wind chime is such a system too. The music arises from the wind, and the person doesn't know in advance exactly what it will turn out to be. Though of course, it doesn't come out very varied.
 
-![](../images/cybersound/chimes.jpg)
+![The silhouette of a wind chime with metal tubes against a cloudy sky](../images/cybersound/chimes.jpg)
 
-Mozart is credited with a «Musical Dice Game», where ready-made elements are combined by random choice. And in the mid-20th century, the composer Iannis Xenakis, developing such ideas, introduced the concept of "stochastic music", which brings to mind that LLMs are now sometimes called "stochastic parrots" (though of course, back then it wasn't yet about "composing from a prompt" at all).
+Mozart is credited with a «Musical Dice Game», where ready-made elements are combined by random choice. In the mid-20th century, the composer Iannis Xenakis, developing such ideas, introduced the concept of "stochastic music" (which brings to mind that today's AI models are sometimes called "stochastic parrots"). And now an ordinary website can have music with randomized elements playing in the background.
 
-Later, Brian Eno became an enthusiast of "generative music". For example, in 2017 he released the album «Reflection» in two versions. The regular one consists of a single [track](https://www.youtube.com/watch?v=NKAtp6qMlSs) almost an hour long. The second is an iOS app based on the album that can generate music endlessly. Eno's comment is interesting:
+Even before the current hype, Brian Eno became an enthusiast of "generative music". For example, in 2017 he released the album «Reflection» in two versions. The regular one consists of a single [track](https://www.youtube.com/watch?v=NKAtp6qMlSs) almost an hour long. The second is an iOS app based on the album that can generate music endlessly. Eno's comment is interesting:
 
 *"My original intention with ambient music was to make endless music, music that would be there as long as you wanted it to be. I wanted also that this music would unfold differently all the time — 'like sitting by a river': it's always the same river, but it's always changing. But recordings — whether vinyl, cassette or CD — are limited in length, and replay identically each time you listen to them. So in the past I was limited (…) But the Reflection app is free of these limitations: it creates an endless and endlessly changing version of the piece of music."*
 
-![](../images/cybersound/eno.jpg)
+![The cover of Brian Eno's album «Reflection»: Eno's face, barely visible in the dark, in a dim warm light](../images/cybersound/eno.jpg)
 
 I like this idea, but ambient is the simpler case: there are no lyrics, for one. And what was happening at the time of «Reflection» with generating the kind of music we're more used to? In 2016, the classic paper «Attention Is All You Need», which laid the foundation for today's LLMs, hadn't come out yet, but the neural networks of the time were already making headlines, for example by beating humans at Go. And the music project «Нейронная оборона» ("Neural Defense") appeared. The ML researchers Ivan Yamshchikov and Alexey Tikhonov tried applying the methods of the time to create songs in the style of Yegor Letov, the frontman of the Russian punk band Grazhdanskaya Oborona ("Civil Defense", known as GO).
 
@@ -350,7 +350,7 @@ In the video's story, as the heroine raises the temperature, she starts choosing
 
 And then she reworks her first line about "neon rain". Instead of the most banal neon, she picks the opposite from this post: a word that in the training datasets was surely very far from the word "cyberpunk". The name of the station: «Шелепиха», Shelepikha.
 
-![](../images/cybersound/01.jpg)
+![The same photo of Shelepikha station at night as at the start of the post](../images/cybersound/01.jpg)
 
 The photo at the beginning of the post was taken by the photographer Aleksandr Popov, who generally [shoots](https://unsplash.com/@5tep5) Moscow and other cities "the cyberpunk way". I like his photos in general, and this one especially for its contrast. (I asked him about cyberpunk music too; it turned out that for him the genre is associated with techno.)
 
