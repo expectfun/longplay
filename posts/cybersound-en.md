@@ -35,7 +35,7 @@ But what does it sound like? What can be called "cyberpunk music"? I think it's 
 ---
 
 ## Answer 1: Soundtracks {#option-1}
-Since cyberpunk is best known from films, their music is the obvious candidate. And in online discussions of "what is cyberpunk music", the one mentioned most often is the music the film composer Vangelis wrote for «Blade Runner» (1982). It became an acknowledged masterpiece, it has its own recognizable style, and I simply love it myself.
+Since cyberpunk is best known from films, their music is the obvious candidate. And the one mentioned most often is the music the film composer Vangelis wrote for «Blade Runner» (1982). It became an acknowledged masterpiece, it has its own recognizable style, and I simply love it myself.
 
 This film is known for its "atmosphere": cars fly unhurriedly between emptied-out skyscrapers with glowing advertisements. A lot of 1940s noir was added to the science fiction: a harsh world and a femme fatale, deep shadows and cigarette smoke, a laconic hero on the trail of criminals. Sitting alone, he pours himself whiskey… and uses a futuristic voice interface, which is no longer from noir.
 
@@ -319,7 +319,7 @@ https://www.youtube.com/watch?v=Z6_ENp_fO_Y
 
 What sets it apart from the others? I think, first of all, the lyrics. I suspect people usually just prompt "sing about GTA 6", leaving the lyrics up to the AI model, and they come out as something like a tag cloud. There's rhyme and meter, all the words fit the topic, but... there's no coherent story in them, no intrigue, no development, no strong authorial stance, no sharp finds, no jokes.
 
-«Working as Intended» has all of that. It's a vivid warning song about the social dangers of AI, where every word seems to be in its place. My first guess was that here a person either wrote the lyrics entirely themselves or steered the LLM very carefully to get something other than standard slop. And later the author confirmed it: "Lyrics are significantly human (though AI-assisted)".
+«Working as Intended» has all of that. It's a vivid warning song about the social dangers of AI, in which every word is in its place. My first guess was that here a person either wrote the lyrics entirely themselves or steered the LLM very carefully to get something other than standard slop. And later the author confirmed it: "Lyrics are significantly human (though AI-assisted)".
 
 In the end, these lyrics were even [broken down](https://www.youtube.com/watch?v=N5FYfFk5KtM) on a channel about ordinary songs by live musicians. Some YouTubers debated the song, with takes like "I hate that it's good". A [Russian version](https://www.youtube.com/watch?v=yeb8BSlzX9s) appeared. But what I liked most is that a [live cover](https://www.youtube.com/watch?v=1oEPRGE4S7w) appeared. While some people complain that "machines are taking music away", here a singer just went... and calmly took it back.
 
