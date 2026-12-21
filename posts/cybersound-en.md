@@ -277,7 +277,7 @@ I like this idea, but ambient is the simpler case: there are no lyrics, for one.
 
 It really was easy to recognize "whose lyrics these were styled after". But it was also easy to criticize the project from the angle of "it's just a copycat": like street musicians who diligently imitate Viktor Tsoi but will never compare to him. And the Russian journalist Yuri Saprykin elegantly summed up his attitude at the time: "Machines may have learned to play Go, but they haven't learned to play GO."
 
-And now, 10 years later, Yamshchikov has again released a record made with modern neural networks. His joint project with Mitya Puzyrev, «Горы» ("Mountains"), released the EP «Жестокаин» (disclaimer: I'm biased here, because Mitya and I were in the same class at school). I especially like the track «[Переучёт](https://www.youtube.com/watch?v=CJPwjG8dY5M)» ("Stocktaking"), but in the context of cyberpunk the most fitting seems to be «Мясные машины» ("Meat Machines"):
+And now, 10 years later, Yamshchikov has again released a record made with modern neural networks. His joint project with Mitya Puzyrev, «Горы» ("Mountains"), released the EP «[Жестокаин](https://artists.landr.com/991048163508)» (disclaimer: I'm biased here, because Mitya and I were in the same class at school). I especially like the track «[Переучёт](https://www.youtube.com/watch?v=CJPwjG8dY5M)» ("Stocktaking"), but in the context of cyberpunk the most fitting seems to be «Мясные машины» ("Meat Machines"):
 
 https://www.youtube.com/watch?v=9dWLqv3UIXY
 
